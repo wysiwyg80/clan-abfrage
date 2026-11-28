@@ -2430,6 +2430,20 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-11-28"
+    },
+    {
+      "name": "Xetlac",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 1001825845,
+      "startPower": 1001825845,
+      "hero_level": 377,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-11-29"
     }
   ],
   "evalStartDate": "2026-11-21",
