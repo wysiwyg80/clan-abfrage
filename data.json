@@ -2416,6 +2416,20 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null
+    },
+    {
+      "name": "td",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 10284113,
+      "startPower": 10284113,
+      "hero_level": 69,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-11-28"
     }
   ],
   "evalStartDate": "2026-11-21",
