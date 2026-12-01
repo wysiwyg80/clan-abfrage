@@ -1,7 +1,7 @@
 {
   "clanName": "BAD LegioXEquentris",
   "clanEmblem": {
-    "type": "sword",
+    "type": "flame",
     "customUrl": ""
   },
   "chestTypeValues": {
@@ -902,5 +902,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-01T16:52:20.670Z"
+  "lastUpdated": "2026-12-01T16:57:11.083Z"
 }
