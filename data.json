@@ -890,16 +890,19 @@
     {
       "name": "Miss Dire",
       "rank": "Anführer",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
       "power": 471614685,
-      "startPower": 471614685,
-      "hero_level": 274,
+      "tower": 0,
+      "chests": {},
+      "silver": 0,
+      "joinDate": "2026-12-12",
       "prevPower": 0,
       "activeDays": 28,
       "customGoal": null,
-      "joinDate": "2026-12-12"
+      "hero_level": 274,
+      "startPower": 471614685,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "goalCyclesLeft": 0
     }
   ],
   "evalStartDate": "2026-11-21",
@@ -917,5 +920,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-12T19:39:47.158Z"
+  "lastUpdated": "2026-12-12T23:03:24.801Z"
 }
