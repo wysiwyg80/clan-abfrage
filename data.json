@@ -1197,6 +1197,48 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Gran Rex",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 241613561,
+      "startPower": 241613561,
+      "hero_level": 239,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Gimli",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 226727065,
+      "startPower": 226727065,
+      "hero_level": 208,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Vudor SK6",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 223023715,
+      "startPower": 223023715,
+      "hero_level": 251,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
