@@ -1555,7 +1555,9 @@
       "rank": "Veteran",
       "power": 88197101,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe der Kobra (Gruft Level 15)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
