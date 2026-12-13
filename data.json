@@ -959,6 +959,34 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Explorer",
+      "rank": "Offizier",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 421628895,
+      "startPower": 421628895,
+      "hero_level": 260,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "F A R Ë S",
+      "rank": "Offizier",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 209924765,
+      "startPower": 209924765,
+      "hero_level": 221,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
