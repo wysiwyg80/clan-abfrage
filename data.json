@@ -1147,7 +1147,9 @@
       "rank": "Veteran",
       "power": 320767185,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Titanstahl-Truhe (Epische Gruft Level 35)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
