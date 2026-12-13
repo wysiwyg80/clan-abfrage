@@ -945,6 +945,20 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-13"
+    },
+    {
+      "name": "WYSIWYG",
+      "rank": "Vorgesetzter",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 431333155,
+      "startPower": 431333155,
+      "hero_level": 253,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
