@@ -903,6 +903,48 @@
       "individualGoal": null,
       "penaltyPercent": null,
       "goalCyclesLeft": 0
+    },
+    {
+      "name": "Rysiek121",
+      "rank": "Vorgesetzter",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 1339171310,
+      "startPower": 1339171310,
+      "hero_level": 409,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Riyash",
+      "rank": "Vorgesetzter",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 695106971,
+      "startPower": 695106971,
+      "hero_level": 304,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Meztigrel",
+      "rank": "Vorgesetzter",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 690368221,
+      "startPower": 690368221,
+      "hero_level": 305,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
