@@ -1407,6 +1407,48 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Orodrafin",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 97985282,
+      "startPower": 97985282,
+      "hero_level": 196,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Lily",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 88936276,
+      "startPower": 88936276,
+      "hero_level": 149,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Xaxa",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 88197101,
+      "startPower": 88197101,
+      "hero_level": 126,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
