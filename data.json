@@ -1617,6 +1617,48 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Bayernbua",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 143571161,
+      "startPower": 143571161,
+      "hero_level": 123,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "ANZ",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 91896373,
+      "startPower": 91896373,
+      "hero_level": 157,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Malobandis",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 89005865,
+      "startPower": 89005865,
+      "hero_level": 154,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
