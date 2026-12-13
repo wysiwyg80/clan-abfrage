@@ -1256,7 +1256,9 @@
       "rank": "Veteran",
       "power": 249733641,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Steintruhe (Gruft Level 20)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
