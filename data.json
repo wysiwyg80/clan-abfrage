@@ -1281,6 +1281,48 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-13"
+    },
+    {
+      "name": "ةداق",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 154955247,
+      "startPower": 154955247,
+      "hero_level": 216,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "nomad",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 148458975,
+      "startPower": 148458975,
+      "hero_level": 152,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
+    },
+    {
+      "name": "Maginad",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 148296133,
+      "startPower": 148296133,
+      "hero_level": 219,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-13"
     }
   ],
   "evalStartDate": "2026-11-21",
