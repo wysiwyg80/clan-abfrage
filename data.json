@@ -888,6 +888,10 @@
     "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": {
       "points": 0,
       "firstSeen": "2026-12-14"
+    },
+    "Trillium-Truhe (Epische Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-12-14"
     }
   },
   "clanData": [
@@ -1779,7 +1783,8 @@
         "Feuertruhe (Gruft Level 20)": 1,
         "Truhe der Kobra (Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Titanstahl-Truhe (Epische Gruft Level 15)": 1
+        "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
+        "Trillium-Truhe (Epische Gruft Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
