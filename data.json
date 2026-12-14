@@ -884,6 +884,10 @@
     "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
       "points": 0,
       "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-12-14"
     }
   },
   "clanData": [
@@ -1603,7 +1607,8 @@
         "Infernale Truhe (Gruft Level 15)": 1,
         "Barbarentruhe (Gruft Level 15)": 1,
         "Truhe der Maya (Gruft Level 15)": 1,
-        "Schöne Truhe (Gruft Level 15)": 1
+        "Schöne Truhe (Gruft Level 15)": 1,
+        "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
