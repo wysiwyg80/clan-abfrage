@@ -1680,7 +1680,9 @@
       "rank": "Veteran",
       "power": 48886748,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
