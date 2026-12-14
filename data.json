@@ -1794,7 +1794,9 @@
       "rank": "Veteran",
       "power": 80867405,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Infernale Truhe (Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
