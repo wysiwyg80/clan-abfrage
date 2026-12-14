@@ -1091,7 +1091,9 @@
       "rank": "Veteran",
       "power": 443794985,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
