@@ -1200,7 +1200,9 @@
       "rank": "Veteran",
       "power": 313607141,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe der Festung der Elfen (Festung Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
