@@ -1651,7 +1651,9 @@
       "rank": "Veteran",
       "power": 83021862,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
