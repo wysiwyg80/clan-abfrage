@@ -1411,7 +1411,9 @@
       "rank": "Veteran",
       "power": 196575086,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe der Maya (Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
