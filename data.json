@@ -1959,7 +1959,9 @@
       "rank": "Veteran",
       "power": 6300894,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe der Orks (Gruft Level 15)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
