@@ -285,6 +285,10 @@
       "points": 100,
       "firstSeen": "2026-11-09"
     },
+    "Trillium-Truhe (Epische Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-12-14"
+    },
     "Trillium-Truhe (Epische Gruft Level 20)": {
       "points": 40,
       "firstSeen": "2026-11-09"
@@ -801,6 +805,10 @@
       "points": 0,
       "firstSeen": "2026-11-09"
     },
+    "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-12-14"
+    },
     "Runentruhe (Lvl. 40–44 Überfallender Runen-Trupp)": {
       "points": 0,
       "firstSeen": "2026-11-09"
@@ -884,14 +892,6 @@
     "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
       "points": 0,
       "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-12-14"
-    },
-    "Trillium-Truhe (Epische Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-12-14"
     }
   },
   "clanData": [
@@ -918,23 +918,23 @@
       "power": 1339171310,
       "tower": 0,
       "chests": {
-        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 6,
-        "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
-        "Schildkröten-Truhe (Epische Gruft Level 25)": 3,
-        "Skarabäus-Truhe (Epische Gruft Level 25)": 2,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 3,
-        "Titanstahl-Truhe (Epische Gruft Level 25)": 2,
-        "Truhe der Verfluchten (Epische Gruft Level 25)": 4,
-        "Truhe des Priesters (Epische Gruft Level 25)": 4,
-        "Minotaurus-Truhe (Epische Gruft Level 25)": 2,
-        "Truhe der alten Bastion (Epische Gruft Level 25)": 1,
+        "Barbarentruhe (Epische Gruft Level 25)": 1,
+        "Harpyien-Truhe (Epische Gruft Level 25)": 2,
         "Skorpion-Truhe (Epische Gruft Level 25)": 1,
         "Trillium-Truhe (Epische Gruft Level 25)": 1,
-        "Barbarentruhe (Epische Gruft Level 25)": 1,
+        "Minotaurus-Truhe (Epische Gruft Level 25)": 2,
+        "Skarabäus-Truhe (Epische Gruft Level 25)": 2,
+        "Titanstahl-Truhe (Epische Gruft Level 25)": 2,
         "Weiße Holztruhe (Epische Gruft Level 25)": 2,
-        "Harpyien-Truhe (Epische Gruft Level 25)": 2
+        "Schildkröten-Truhe (Epische Gruft Level 25)": 3,
+        "Truhe des Priesters (Epische Gruft Level 25)": 4,
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 2,
+        "Truhe der Verfluchten (Epische Gruft Level 25)": 4,
+        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 6,
+        "Truhe der alten Bastion (Epische Gruft Level 25)": 1,
+        "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 1,
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 3
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -943,9 +943,9 @@
       "customGoal": null,
       "hero_level": 409,
       "startPower": 1339171310,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Riyash",
@@ -960,9 +960,9 @@
       "customGoal": null,
       "hero_level": 304,
       "startPower": 695106971,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Meztigrel",
@@ -977,9 +977,9 @@
       "customGoal": null,
       "hero_level": 305,
       "startPower": 690368221,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "WYSIWYG",
@@ -987,12 +987,12 @@
       "power": 431333155,
       "tower": 0,
       "chests": {
-        "Schildkröten-Truhe (Epische Gruft Level 20)": 1,
-        "Vergessene Truhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
-        "Aufgegebene Truhe (Epische Gruft Level 20)": 1
+        "Vergessene Truhe (Gruft Level 25)": 1,
+        "Aufgegebene Truhe (Epische Gruft Level 20)": 1,
+        "Schildkröten-Truhe (Epische Gruft Level 20)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1001,9 +1001,9 @@
       "customGoal": null,
       "hero_level": 253,
       "startPower": 431333155,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Explorer",
@@ -1011,18 +1011,18 @@
       "power": 421628895,
       "tower": 0,
       "chests": {
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
-        "Schöne Truhe (Gruft Level 25)": 4,
-        "Weiße Holztruhe (Epische Gruft Level 30)": 1,
-        "Truhe der Maya (Gruft Level 25)": 2,
+        "Sandtruhe (Gruft Level 20)": 1,
         "Steintruhe (Gruft Level 25)": 3,
+        "Barbarentruhe (Gruft Level 25)": 1,
+        "Schöne Truhe (Gruft Level 25)": 4,
+        "Truhe der Maya (Gruft Level 25)": 2,
         "Truhe der Orks (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
-        "Barbarentruhe (Gruft Level 25)": 1,
-        "Sandtruhe (Gruft Level 20)": 1
+        "Weiße Holztruhe (Epische Gruft Level 30)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1031,9 +1031,9 @@
       "customGoal": null,
       "hero_level": 260,
       "startPower": 421628895,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "F A R Ë S",
@@ -1050,9 +1050,9 @@
       "customGoal": null,
       "hero_level": 221,
       "startPower": 209924765,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Tanmisis",
@@ -1067,9 +1067,9 @@
       "customGoal": null,
       "hero_level": 361,
       "startPower": 1146646605,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "naked tiger",
@@ -1084,9 +1084,9 @@
       "customGoal": null,
       "hero_level": 368,
       "startPower": 997548055,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Riyash IV",
@@ -1101,9 +1101,9 @@
       "customGoal": null,
       "hero_level": 292,
       "startPower": 487245990,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Magellan",
@@ -1111,15 +1111,15 @@
       "power": 456936945,
       "tower": 0,
       "chests": {
-        "Truhe der Kobra (Gruft Level 25)": 4,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3,
-        "Truhe der Maya (Gruft Level 25)": 3,
-        "Weiße Holztruhe (Epische Gruft Level 25)": 1,
+        "Sandtruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 2,
         "Barbarentruhe (Gruft Level 25)": 2,
-        "Sandtruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
-        "Truhe der Orks (Gruft Level 25)": 1
+        "Truhe der Maya (Gruft Level 25)": 3,
+        "Truhe der Orks (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 4,
+        "Weiße Holztruhe (Epische Gruft Level 25)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1128,9 +1128,9 @@
       "customGoal": null,
       "hero_level": 271,
       "startPower": 456936945,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Cologne am Rhein",
@@ -1138,13 +1138,13 @@
       "power": 443794985,
       "tower": 0,
       "chests": {
-        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
-        "Truhe des Priesters (Epische Gruft Level 25)": 2,
+        "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
-        "Barbarentruhe (Gruft Level 25)": 1,
-        "Truhe der Festung der Elfen (Festung Level 30)": 2
+        "Truhe des Priesters (Epische Gruft Level 25)": 2,
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
+        "Truhe der Festung der Elfen (Festung Level 30)": 2,
+        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1153,9 +1153,9 @@
       "customGoal": null,
       "hero_level": 254,
       "startPower": 443794985,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Babsi 3",
@@ -1163,16 +1163,16 @@
       "power": 419306280,
       "tower": 0,
       "chests": {
-        "Truhe der Orks (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Orks (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 9,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 13,
         "Trillium-Truhe (Epische Gruft Level 30)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 13,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 9
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1181,9 +1181,9 @@
       "customGoal": null,
       "hero_level": 276,
       "startPower": 419306280,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "DRACULA",
@@ -1198,9 +1198,9 @@
       "customGoal": null,
       "hero_level": 259,
       "startPower": 418610635,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Augustinus",
@@ -1210,8 +1210,8 @@
       "chests": {
         "Knochentruhe (Gruft Level 25)": 2,
         "Truhe der Maya (Gruft Level 25)": 1,
-        "Trillium-Truhe (Epische Gruft Level 25)": 1,
-        "Kobalt-Truhe (Epische Gruft Level 25)": 1
+        "Kobalt-Truhe (Epische Gruft Level 25)": 1,
+        "Trillium-Truhe (Epische Gruft Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1220,9 +1220,9 @@
       "customGoal": null,
       "hero_level": 271,
       "startPower": 361526410,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Auzar",
@@ -1230,12 +1230,12 @@
       "power": 320767185,
       "tower": 0,
       "chests": {
-        "Titanstahl-Truhe (Epische Gruft Level 35)": 1,
-        "Harpyien-Truhe (Epische Gruft Level 30)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
+        "Knochentruhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 1,
-        "Knochentruhe (Gruft Level 25)": 1
+        "Harpyien-Truhe (Epische Gruft Level 30)": 1,
+        "Titanstahl-Truhe (Epische Gruft Level 35)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1244,9 +1244,9 @@
       "customGoal": null,
       "hero_level": 244,
       "startPower": 320767185,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Riyash III",
@@ -1261,9 +1261,9 @@
       "customGoal": null,
       "hero_level": 227,
       "startPower": 313779072,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Biin",
@@ -1271,9 +1271,9 @@
       "power": 313607141,
       "tower": 0,
       "chests": {
+        "Knochentruhe (Gruft Level 25)": 1,
         "Truhe der Festung der Elfen (Festung Level 25)": 11,
-        "Truhe der Festung der Verfluchten (Festung Level 25)": 4,
-        "Knochentruhe (Gruft Level 25)": 1
+        "Truhe der Festung der Verfluchten (Festung Level 25)": 4
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1282,9 +1282,9 @@
       "customGoal": null,
       "hero_level": 236,
       "startPower": 313607141,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Maem",
@@ -1301,9 +1301,9 @@
       "customGoal": null,
       "hero_level": 247,
       "startPower": 301386129,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Dalas",
@@ -1318,9 +1318,9 @@
       "customGoal": null,
       "hero_level": 240,
       "startPower": 292339065,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "ICHNOS",
@@ -1335,9 +1335,9 @@
       "customGoal": null,
       "hero_level": 234,
       "startPower": 257282875,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Granidred",
@@ -1345,16 +1345,16 @@
       "power": 249733641,
       "tower": 0,
       "chests": {
-        "Steintruhe (Gruft Level 20)": 3,
-        "Truhe der Maya (Gruft Level 20)": 2,
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 2,
-        "Runentruhe (Lvl. 30-34 Überfallender Runen-Trupp)": 1,
-        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 2,
-        "Infernale Truhe (Gruft Level 20)": 1,
+        "Steintruhe (Gruft Level 20)": 3,
+        "Truhe der Maya (Gruft Level 20)": 2,
         "Truhe der Orks (Gruft Level 20)": 1,
+        "Infernale Truhe (Gruft Level 20)": 1,
         "Truhe der Kobra (Gruft Level 20)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 6
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 6,
+        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 2,
+        "Runentruhe (Lvl. 30-34 Überfallender Runen-Trupp)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1363,9 +1363,9 @@
       "customGoal": null,
       "hero_level": 226,
       "startPower": 249733641,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Gran Rex",
@@ -1373,8 +1373,8 @@
       "power": 241613561,
       "tower": 0,
       "chests": {
-        "Vergessene Truhe (Gruft Level 20)": 1,
-        "Truhe der Orks (Gruft Level 20)": 1
+        "Truhe der Orks (Gruft Level 20)": 1,
+        "Vergessene Truhe (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1383,9 +1383,9 @@
       "customGoal": null,
       "hero_level": 239,
       "startPower": 241613561,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Gimli",
@@ -1393,10 +1393,10 @@
       "power": 226727065,
       "tower": 0,
       "chests": {
+        "Feuertruhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 20)": 3,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
         "Weiße Holztruhe (Epische Gruft Level 20)": 1,
-        "Feuertruhe (Gruft Level 25)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1405,9 +1405,9 @@
       "customGoal": null,
       "hero_level": 208,
       "startPower": 226727065,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Vudor SK6",
@@ -1415,9 +1415,9 @@
       "power": 223023715,
       "tower": 0,
       "chests": {
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
+        "Harpyien-Truhe (Epische Gruft Level 15)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 20)": 1,
-        "Harpyien-Truhe (Epische Gruft Level 15)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1426,9 +1426,9 @@
       "customGoal": null,
       "hero_level": 251,
       "startPower": 223023715,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Roula",
@@ -1436,8 +1436,8 @@
       "power": 218629941,
       "tower": 0,
       "chests": {
-        "Truhe der Orks (Gruft Level 20)": 2,
-        "Sandtruhe (Gruft Level 20)": 1
+        "Sandtruhe (Gruft Level 20)": 1,
+        "Truhe der Orks (Gruft Level 20)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1446,9 +1446,9 @@
       "customGoal": null,
       "hero_level": 214,
       "startPower": 218629941,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Eldriel",
@@ -1456,14 +1456,14 @@
       "power": 196575086,
       "tower": 0,
       "chests": {
-        "Truhe der Maya (Gruft Level 25)": 2,
         "Sandtruhe (Gruft Level 25)": 1,
-        "Vergessene Truhe (Gruft Level 25)": 3,
-        "Truhe der Kobra (Gruft Level 25)": 1,
-        "Schöne Truhe (Gruft Level 25)": 2,
         "Steintruhe (Gruft Level 25)": 3,
+        "Knochentruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
-        "Knochentruhe (Gruft Level 25)": 1
+        "Schöne Truhe (Gruft Level 25)": 2,
+        "Truhe der Maya (Gruft Level 25)": 2,
+        "Truhe der Kobra (Gruft Level 25)": 1,
+        "Vergessene Truhe (Gruft Level 25)": 3
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1472,9 +1472,9 @@
       "customGoal": null,
       "hero_level": 228,
       "startPower": 196575086,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "King Slayer",
@@ -1489,9 +1489,9 @@
       "customGoal": null,
       "hero_level": 209,
       "startPower": 173469768,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "ةداق",
@@ -1506,9 +1506,9 @@
       "customGoal": null,
       "hero_level": 216,
       "startPower": 154955247,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "nomad",
@@ -1516,12 +1516,12 @@
       "power": 148458975,
       "tower": 0,
       "chests": {
-        "Truhe der Orks (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Orks (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
-        "Vergessene Truhe (Gruft Level 20)": 1
+        "Vergessene Truhe (Gruft Level 20)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1530,9 +1530,9 @@
       "customGoal": null,
       "hero_level": 152,
       "startPower": 148458975,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Maginad",
@@ -1541,10 +1541,10 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
-        "Vergessene Truhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 1,
-        "Truhe der alten Bastion (Epische Gruft Level 30)": 1
+        "Vergessene Truhe (Gruft Level 25)": 1,
+        "Truhe der alten Bastion (Epische Gruft Level 30)": 1,
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1553,9 +1553,9 @@
       "customGoal": null,
       "hero_level": 219,
       "startPower": 148296133,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Arik",
@@ -1564,8 +1564,8 @@
       "tower": 0,
       "chests": {
         "Steintruhe (Gruft Level 20)": 1,
-        "Schöne Truhe (Gruft Level 20)": 1,
-        "Knochentruhe (Gruft Level 20)": 1
+        "Knochentruhe (Gruft Level 20)": 1,
+        "Schöne Truhe (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1574,9 +1574,9 @@
       "customGoal": null,
       "hero_level": 150,
       "startPower": 142640741,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Frederico Freitas",
@@ -1584,12 +1584,12 @@
       "power": 141037756,
       "tower": 0,
       "chests": {
-        "Truhe der Kobra (Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 15,
         "Sandtruhe (Gruft Level 25)": 1,
-        "Vergessene Truhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2
+        "Truhe der Kobra (Gruft Level 25)": 1,
+        "Vergessene Truhe (Gruft Level 25)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 15
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1598,9 +1598,9 @@
       "customGoal": null,
       "hero_level": 201,
       "startPower": 141037756,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Que",
@@ -1615,9 +1615,9 @@
       "customGoal": null,
       "hero_level": 210,
       "startPower": 128599005,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "AyBars",
@@ -1625,10 +1625,10 @@
       "power": 116779366,
       "tower": 0,
       "chests": {
-        "Schöne Truhe (Gruft Level 20)": 1,
-        "Vergessene Truhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
+        "Schöne Truhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
+        "Vergessene Truhe (Gruft Level 20)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 20)": 1
       },
       "silver": 0,
@@ -1638,9 +1638,9 @@
       "customGoal": null,
       "hero_level": 212,
       "startPower": 116779366,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Burigas",
@@ -1655,9 +1655,9 @@
       "customGoal": null,
       "hero_level": 186,
       "startPower": 108941305,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "SaturdayNightFever",
@@ -1665,16 +1665,16 @@
       "power": 108709843,
       "tower": 0,
       "chests": {
-        "Schöne Truhe (Gruft Level 20)": 1,
-        "Vergessene Truhe (Gruft Level 20)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
-        "Truhe der Kobra (Gruft Level 20)": 2,
-        "Vergessene Truhe (Gruft Level 25)": 1,
         "Sandtruhe (Gruft Level 20)": 1,
+        "Knochentruhe (Gruft Level 20)": 1,
+        "Barbarentruhe (Gruft Level 20)": 1,
+        "Schöne Truhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 25)": 2,
         "Truhe der Orks (Gruft Level 25)": 1,
-        "Barbarentruhe (Gruft Level 20)": 1,
-        "Knochentruhe (Gruft Level 20)": 1
+        "Truhe der Kobra (Gruft Level 20)": 2,
+        "Vergessene Truhe (Gruft Level 20)": 1,
+        "Vergessene Truhe (Gruft Level 25)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1683,9 +1683,9 @@
       "customGoal": null,
       "hero_level": 166,
       "startPower": 108709843,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Orodrafin",
@@ -1693,9 +1693,9 @@
       "power": 97985282,
       "tower": 0,
       "chests": {
-        "Infernale Truhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
-        "Truhe der Orks (Gruft Level 25)": 1
+        "Truhe der Orks (Gruft Level 25)": 1,
+        "Infernale Truhe (Gruft Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1704,9 +1704,9 @@
       "customGoal": null,
       "hero_level": 196,
       "startPower": 97985282,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Lily",
@@ -1721,9 +1721,9 @@
       "customGoal": null,
       "hero_level": 149,
       "startPower": 88936276,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Xaxa",
@@ -1731,16 +1731,16 @@
       "power": 88197101,
       "tower": 0,
       "chests": {
+        "Gladiatorentruhe (Arena)": 2,
+        "Barbarentruhe (Gruft Level 15)": 1,
+        "Schöne Truhe (Gruft Level 15)": 2,
+        "Truhe der Maya (Gruft Level 15)": 1,
+        "Infernale Truhe (Gruft Level 15)": 3,
         "Truhe der Kobra (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 15)": 2,
-        "Infernale Truhe (Gruft Level 15)": 3,
-        "Barbarentruhe (Gruft Level 15)": 1,
-        "Truhe der Maya (Gruft Level 15)": 1,
-        "Schöne Truhe (Gruft Level 15)": 2,
-        "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 4,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Gladiatorentruhe (Arena)": 2
+        "Truhe der Festung der Elfen (Festung Level 20)": 4,
+        "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1749,9 +1749,9 @@
       "customGoal": null,
       "hero_level": 126,
       "startPower": 88197101,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "KX CP",
@@ -1766,9 +1766,9 @@
       "customGoal": null,
       "hero_level": 141,
       "startPower": 86756145,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "ASLAN BİNİCİSİ",
@@ -1785,9 +1785,9 @@
       "customGoal": null,
       "hero_level": 155,
       "startPower": 83021862,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Aurora",
@@ -1802,9 +1802,9 @@
       "customGoal": null,
       "hero_level": 147,
       "startPower": 80867405,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Eyvening",
@@ -1823,9 +1823,9 @@
       "customGoal": null,
       "hero_level": 120,
       "startPower": 68810251,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Vudorr",
@@ -1833,9 +1833,9 @@
       "power": 48886748,
       "tower": 0,
       "chests": {
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Truhe der Kobra (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 20)": 1,
+        "Truhe der Kobra (Gruft Level 20)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Truhe der Festung der Elfen (Festung Level 15)": 5
       },
       "silver": 0,
@@ -1845,9 +1845,9 @@
       "customGoal": null,
       "hero_level": 113,
       "startPower": 48886748,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "LORD MOSQUITÉ",
@@ -1862,9 +1862,9 @@
       "customGoal": null,
       "hero_level": 140,
       "startPower": 43334921,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Floyergus 2",
@@ -1882,9 +1882,9 @@
       "customGoal": null,
       "hero_level": 122,
       "startPower": 33584271,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Keratius",
@@ -1901,9 +1901,9 @@
       "customGoal": null,
       "hero_level": 131,
       "startPower": 33296766,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Despina",
@@ -1911,16 +1911,16 @@
       "power": 32148810,
       "tower": 0,
       "chests": {
-        "Truhe der Festung der Elfen (Festung Level 15)": 2,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 1,
         "Truhe der Kobra (Gruft Level 20)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
+        "Vergessene Truhe (Gruft Level 20)": 1,
         "Trillium-Truhe (Epische Gruft Level 15)": 1,
-        "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1,
+        "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
-        "Vergessene Truhe (Gruft Level 20)": 1
+        "Truhe der Festung der Elfen (Festung Level 15)": 2,
+        "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1929,9 +1929,9 @@
       "customGoal": null,
       "hero_level": 71,
       "startPower": 32148810,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Ariswyn",
@@ -1939,11 +1939,11 @@
       "power": 9636273,
       "tower": 0,
       "chests": {
-        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Truhe der Orks (Gruft Level 15)": 1,
         "Knochentruhe (Gruft Level 15)": 1,
+        "Schöne Truhe (Gruft Level 15)": 1,
+        "Truhe der Orks (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 15)": 1,
-        "Schöne Truhe (Gruft Level 15)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1952,9 +1952,9 @@
       "customGoal": null,
       "hero_level": 51,
       "startPower": 9636273,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Ironwind",
@@ -1969,9 +1969,9 @@
       "customGoal": null,
       "hero_level": 61,
       "startPower": 6494809,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Ria",
@@ -1979,9 +1979,9 @@
       "power": 6300894,
       "tower": 0,
       "chests": {
+        "Barbarentruhe (Gruft Level 15)": 2,
         "Truhe der Orks (Gruft Level 15)": 1,
-        "Truhe der Kobra (Gruft Level 15)": 1,
-        "Barbarentruhe (Gruft Level 15)": 2
+        "Truhe der Kobra (Gruft Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1990,9 +1990,9 @@
       "customGoal": null,
       "hero_level": 55,
       "startPower": 6300894,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Bayernbua",
@@ -2007,9 +2007,9 @@
       "customGoal": null,
       "hero_level": 123,
       "startPower": 143571161,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "ANZ",
@@ -2024,9 +2024,9 @@
       "customGoal": null,
       "hero_level": 157,
       "startPower": 91896373,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Malobandis",
@@ -2041,9 +2041,9 @@
       "customGoal": null,
       "hero_level": 154,
       "startPower": 89005865,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "travelling wilburys",
@@ -2051,10 +2051,10 @@
       "power": 79598145,
       "tower": 0,
       "chests": {
-        "Knochentruhe (Gruft Level 15)": 1,
         "Feuertruhe (Gruft Level 15)": 1,
-        "Truhe der Kobra (Gruft Level 20)": 1,
-        "Truhe der Maya (Gruft Level 15)": 1
+        "Knochentruhe (Gruft Level 15)": 1,
+        "Truhe der Maya (Gruft Level 15)": 1,
+        "Truhe der Kobra (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2063,9 +2063,9 @@
       "customGoal": null,
       "hero_level": 117,
       "startPower": 79598145,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "cp banner",
@@ -2080,9 +2080,9 @@
       "customGoal": null,
       "hero_level": 52,
       "startPower": 13214850,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Arashigore",
@@ -2090,10 +2090,10 @@
       "power": 9305672,
       "tower": 0,
       "chests": {
-        "Knochentruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1,
-        "Truhe der Kobra (Gruft Level 15)": 1,
-        "Barbarentruhe (Gruft Level 15)": 1
+        "Knochentruhe (Gruft Level 15)": 1,
+        "Barbarentruhe (Gruft Level 15)": 1,
+        "Truhe der Kobra (Gruft Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2102,9 +2102,9 @@
       "customGoal": null,
       "hero_level": 67,
       "startPower": 9305672,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2122,5 +2122,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-13T17:23:30.336Z"
+  "lastUpdated": "2026-12-14T17:29:38.062Z"
 }
