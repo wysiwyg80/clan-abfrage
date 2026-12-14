@@ -977,7 +977,9 @@
       "rank": "Offizier",
       "power": 421628895,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
