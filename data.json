@@ -1083,7 +1083,8 @@
       "power": 209924765,
       "tower": 0,
       "chests": {
-        "Knochentruhe (Gruft Level 25)": 1
+        "Knochentruhe (Gruft Level 25)": 1,
+        "Feuertruhe (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
