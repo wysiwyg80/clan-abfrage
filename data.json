@@ -2287,6 +2287,20 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null
+    },
+    {
+      "name": "ARAGORN",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 260573371,
+      "startPower": 260573371,
+      "hero_level": 218,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-15"
     }
   ],
   "evalStartDate": "2026-12-13",
