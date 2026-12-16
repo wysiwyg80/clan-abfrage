@@ -1235,7 +1235,7 @@
       "name": "Babsi 3",
       "rank": "Veteran",
       "power": 419306280,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
@@ -1366,7 +1366,7 @@
       "name": "Biin",
       "rank": "Veteran",
       "power": 313607141,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
@@ -1388,7 +1388,7 @@
       "name": "Maem",
       "rank": "Veteran",
       "power": 301386129,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der epischen Monster (Epischer Trupp der Untoten)": 1
       },
@@ -1472,7 +1472,7 @@
       "name": "Gran Rex",
       "rank": "Veteran",
       "power": 241613561,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Orks (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 20)": 1
@@ -1703,7 +1703,7 @@
       "name": "Frederico Freitas",
       "rank": "Veteran",
       "power": 141037756,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
@@ -1777,7 +1777,7 @@
       "name": "Burigas",
       "rank": "Veteran",
       "power": 108941305,
-      "tower": 0,
+      "tower": 1,
       "chests": {},
       "silver": 0,
       "joinDate": "2026-12-13",
