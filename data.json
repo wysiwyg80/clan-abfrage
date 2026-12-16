@@ -985,7 +985,7 @@
       "name": "Riyash",
       "rank": "Vorgesetzter",
       "power": 695106971,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 1,
@@ -1347,7 +1347,7 @@
       "name": "Riyash III",
       "rank": "Veteran",
       "power": 313779072,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Steintruhe (Gruft Level 25)": 3
       },
@@ -1407,7 +1407,7 @@
       "name": "Dalas",
       "rank": "Veteran",
       "power": 292339065,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Festung der Verfluchten (Festung Level 20)": 1
       },
@@ -1587,7 +1587,7 @@
       "name": "King Slayer",
       "rank": "Veteran",
       "power": 173469768,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 3,
@@ -1794,7 +1794,7 @@
       "name": "SaturdayNightFever",
       "rank": "Veteran",
       "power": 108709843,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
