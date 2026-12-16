@@ -1540,7 +1540,7 @@
       "name": "Roula",
       "rank": "Veteran",
       "power": 218629941,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 3,
         "Schöne Truhe (Gruft Level 25)": 1,
@@ -1941,7 +1941,7 @@
       "name": "Aurora",
       "rank": "Veteran",
       "power": 80867405,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
@@ -2069,7 +2069,7 @@
       "name": "Despina",
       "rank": "Veteran",
       "power": 32148810,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 2,
