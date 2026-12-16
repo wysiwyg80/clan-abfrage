@@ -1561,7 +1561,7 @@
       "name": "Eldriel",
       "rank": "Veteran",
       "power": 196575086,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 3,
@@ -1654,7 +1654,7 @@
       "name": "Maginad",
       "rank": "Veteran",
       "power": 148296133,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
@@ -1794,7 +1794,7 @@
       "name": "SaturdayNightFever",
       "rank": "Veteran",
       "power": 108709843,
-      "tower": 1,
+      "tower": 2,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
@@ -2050,7 +2050,7 @@
       "name": "Keratius",
       "rank": "Veteran",
       "power": 33296766,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1
       },
