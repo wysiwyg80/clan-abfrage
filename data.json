@@ -1108,7 +1108,7 @@
       "name": "Tanmisis",
       "rank": "Veteran",
       "power": 1146646605,
-      "tower": 0,
+      "tower": 1,
       "chests": {},
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1280,7 +1280,7 @@
       "name": "Augustinus",
       "rank": "Veteran",
       "power": 361526410,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 4,
         "Feuertruhe (Gruft Level 25)": 6,
@@ -1625,7 +1625,7 @@
       "name": "nomad",
       "rank": "Veteran",
       "power": 148458975,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
