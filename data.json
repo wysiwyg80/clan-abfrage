@@ -1053,7 +1053,7 @@
       "name": "Explorer",
       "rank": "Offizier",
       "power": 421628895,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Sandtruhe (Gruft Level 25)": 2,
@@ -1142,7 +1142,7 @@
       "name": "Riyash IV",
       "rank": "Veteran",
       "power": 487245990,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
@@ -1314,7 +1314,7 @@
       "name": "Auzar",
       "rank": "Veteran",
       "power": 320767185,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 1,
@@ -1492,7 +1492,7 @@
       "name": "Gimli",
       "rank": "Veteran",
       "power": 226727065,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 20)": 3,
@@ -1876,7 +1876,7 @@
       "name": "Xaxa",
       "rank": "Veteran",
       "power": 88197101,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 4,
         "Steintruhe (Gruft Level 15)": 1,
@@ -2110,7 +2110,7 @@
       "name": "Ariswyn",
       "rank": "Veteran",
       "power": 9636273,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1,
