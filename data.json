@@ -1987,8 +1987,16 @@
     {
       "name": "Vudorr",
       "rank": "Veteran",
+      "hero_level": 113,
       "power": 48886748,
-      "tower": 0,
+      "startPower": 48886748,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Barbarentruhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 20)": 2,
@@ -1996,16 +2004,8 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
         "Truhe der Festung der Elfen (Festung Level 15)": 5
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 113,
-      "startPower": 48886748,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "LORD MOSQUITÉ",
@@ -2304,5 +2304,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-16T17:38:07.110Z"
+  "lastUpdated": "2026-12-16T17:39:00.332Z"
 }
