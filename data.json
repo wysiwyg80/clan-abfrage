@@ -1008,7 +1008,8 @@
         "Vergessene Truhe (Gruft Level 25)": 1,
         "Weiße Holztruhe (Epische Gruft Level 35)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 3,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
