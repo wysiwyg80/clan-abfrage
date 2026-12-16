@@ -2276,7 +2276,9 @@
       "rank": "Veteran",
       "power": 260573371,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Schöne Truhe (Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-15",
       "prevPower": 0,
