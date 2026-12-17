@@ -2137,7 +2137,9 @@
       "rank": "Veteran",
       "power": 43334921,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Truhe des Händlers (Söldner-Börse)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
