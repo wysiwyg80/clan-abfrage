@@ -1316,9 +1316,17 @@
     },
     {
       "name": "Augustinus",
-      "rank": "Veteran",
+      "rank": "Vorgesetzter",
+      "hero_level": 271,
       "power": 361526410,
+      "startPower": 361526410,
       "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 4,
         "Feuertruhe (Gruft Level 25)": 7,
@@ -1343,16 +1351,8 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 271,
-      "startPower": 361526410,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "Auzar",
@@ -1659,23 +1659,6 @@
       "penaltyPercent": null
     },
     {
-      "name": "ةداق",
-      "rank": "Veteran",
-      "power": 154955247,
-      "tower": 0,
-      "chests": {},
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 216,
-      "startPower": 154955247,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null
-    },
-    {
       "name": "nomad",
       "rank": "Veteran",
       "power": 148458975,
@@ -1950,9 +1933,17 @@
     },
     {
       "name": "Xaxa",
-      "rank": "Veteran",
+      "rank": "Offizier",
+      "hero_level": 126,
       "power": 88197101,
+      "startPower": 88197101,
       "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Gladiatorentruhe (Arena)": 8,
         "Sandtruhe (Gruft Level 15)": 1,
@@ -1969,16 +1960,8 @@
         "Truhe der Festung der Elfen (Festung Level 20)": 4,
         "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 126,
-      "startPower": 88197101,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "KX CP",
@@ -2423,40 +2406,43 @@
       "customGoal": null,
       "hero_level": 377,
       "startPower": 1018469745,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
-      "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "penaltyPercent": null
     },
     {
       "name": "Kaz1",
       "rank": "Soldat",
-      "hero_level": 106,
       "power": 35429091,
-      "startPower": 35429091,
       "tower": 0,
+      "chests": {},
+      "growth": 0,
       "silver": 0,
+      "joinDate": "2026-12-17",
+      "customGoal": null,
+      "hero_level": 106,
+      "startPower": 35429091,
+      "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-17",
-      "chests": {},
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "bankedTowerPoints": 0
     },
     {
       "name": "Bär",
       "rank": "Veteran",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
       "power": 388646351,
-      "startPower": 388646351,
-      "hero_level": 241,
+      "tower": 0,
+      "chests": {},
+      "silver": 0,
+      "joinDate": "2026-12-17",
       "prevPower": 0,
       "activeDays": 28,
       "customGoal": null,
-      "joinDate": "2026-12-17"
+      "hero_level": 241,
+      "startPower": 388646351,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "goalCyclesLeft": 0
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2474,5 +2460,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-17T11:07:00.871Z"
+  "lastUpdated": "2026-12-17T11:20:57.221Z"
 }
