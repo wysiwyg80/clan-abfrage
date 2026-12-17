@@ -1446,7 +1446,8 @@
         "Truhe der Festung der Verfluchten (Festung Level 25)": 10,
         "Holztruhe (Bank)": 3,
         "Truhe des Händlers (Söldner-Börse)": 1,
-        "Schneemann-Truhe (Schneemann)": 1
+        "Schneemann-Truhe (Schneemann)": 1,
+        "Barbarentruhe (Gruft Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
