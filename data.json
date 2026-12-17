@@ -2430,19 +2430,19 @@
     {
       "name": "Bär",
       "rank": "Veteran",
-      "power": 388646351,
-      "tower": 0,
-      "chests": {},
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
       "hero_level": 241,
+      "power": 388646351,
       "startPower": 388646351,
+      "tower": 0,
+      "silver": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "goalCyclesLeft": 0
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-16",
+      "chests": {},
+      "bankedTowerPoints": 0,
+      "growth": 0
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2460,5 +2460,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-17T11:20:57.221Z"
+  "lastUpdated": "2026-12-17T11:23:09.354Z"
 }
