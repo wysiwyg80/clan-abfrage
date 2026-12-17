@@ -89,6 +89,10 @@
       "points": 125,
       "firstSeen": "2026-11-18"
     },
+    "Schneemann-Truhe (Schneemann)": {
+      "points": 0,
+      "firstSeen": "2026-12-16"
+    },
     "Barbarentruhe (Gruft Level 15)": {
       "points": 15,
       "firstSeen": "2026-11-09"
@@ -892,10 +896,6 @@
     "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
       "points": 0,
       "firstSeen": "2026-11-09"
-    },
-    "Schneemann-Truhe (Schneemann)": {
-      "points": 0,
-      "firstSeen": "2026-12-16"
     }
   },
   "clanData": [
@@ -915,15 +915,15 @@
         "Infernale Truhe (Gruft Level 25)": 2,
         "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 3,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Barbarentruhe (Epische Gruft Level 30)": 1,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 6,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 3,
-        "Truhe der Festung der Elfen (Festung Level 30)": 2,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 2,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Truhe der Festung der Elfen (Festung Level 30)": 2,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-12",
@@ -942,11 +942,14 @@
       "power": 1339171310,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 25)": 1,
+        "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 2,
         "Vergessene Truhe (Gruft Level 25)": 1,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Kobalt-Truhe (Epische Gruft Level 30)": 3,
         "Barbarentruhe (Epische Gruft Level 25)": 1,
         "Barbarentruhe (Epische Gruft Level 30)": 2,
@@ -963,32 +966,29 @@
         "Weiße Holztruhe (Epische Gruft Level 25)": 2,
         "Aufgegebene Truhe (Epische Gruft Level 30)": 1,
         "Geflochtene Truhe (Epische Gruft Level 30)": 3,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 25)": 3,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
         "Truhe des Priesters (Epische Gruft Level 25)": 4,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 2,
         "Seltene Truhe des Wohlstands (Clan-Wohlstand)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 1,
+        "Truhe der Festung der Elfen (Festung Level 30)": 47,
         "Truhe der Verfluchten (Epische Gruft Level 25)": 4,
         "Truhe der Verfluchten (Epische Gruft Level 30)": 2,
         "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 6,
         "Truhe der alten Bastion (Epische Gruft Level 25)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 2,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 10,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 6,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1,
         "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 1,
         "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1,
         "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 3,
         "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 2,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 10,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
-        "Sandtruhe (Gruft Level 25)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 6,
-        "Feuertruhe (Gruft Level 25)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 2,
-        "Truhe der Festung der Elfen (Festung Level 30)": 47,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 227,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 227
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1008,14 +1008,14 @@
       "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 1,
+        "Barbarentruhe (Gruft Level 25)": 2,
         "Truhe der Orks (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
-        "Weiße Holztruhe (Epische Gruft Level 35)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 3,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
+        "Weiße Holztruhe (Epische Gruft Level 35)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 238,
-        "Barbarentruhe (Gruft Level 25)": 2
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 3,
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 238
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1034,16 +1034,16 @@
       "power": 690368221,
       "tower": 0,
       "chests": {
-        "Truhe der Kobra (Gruft Level 25)": 1,
-        "Barbarentruhe (Gruft Level 25)": 2,
-        "Truhe der Orks (Gruft Level 25)": 2,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
-        "Schöne Truhe (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
-        "Infernale Truhe (Gruft Level 25)": 1,
+        "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
-        "Sandtruhe (Gruft Level 25)": 1,
+        "Barbarentruhe (Gruft Level 25)": 2,
+        "Schöne Truhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Orks (Gruft Level 25)": 2,
+        "Infernale Truhe (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1
       },
       "silver": 0,
@@ -1063,20 +1063,20 @@
       "power": 431333155,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 3,
         "Schöne Truhe (Gruft Level 25)": 4,
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 2,
         "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Aufgegebene Truhe (Epische Gruft Level 20)": 1,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 4,
         "Truhe der Verfluchten (Epische Gruft Level 20)": 1,
-        "Truhe der alten Bastion (Epische Gruft Level 20)": 1,
-        "Sandtruhe (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Truhe der alten Bastion (Epische Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1131,18 +1131,18 @@
       "chests": {
         "Feuertruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 25)": 1,
-        "Truhe der Festung der Verfluchten (Festung Level 25)": 2,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
         "Harpyien-Truhe (Epische Gruft Level 25)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 2,
-        "Geflochtene Truhe (Epische Gruft Level 25)": 1,
-        "Skarabäus-Truhe (Epische Gruft Level 25)": 2,
-        "Truhe des Priesters (Epische Gruft Level 25)": 1,
+        "Skorpion-Truhe (Epische Gruft Level 30)": 1,
         "Trillium-Truhe (Epische Gruft Level 25)": 1,
+        "Minotaurus-Truhe (Epische Gruft Level 30)": 1,
+        "Skarabäus-Truhe (Epische Gruft Level 25)": 2,
         "Weiße Holztruhe (Epische Gruft Level 25)": 1,
         "Aufgegebene Truhe (Epische Gruft Level 25)": 1,
-        "Skorpion-Truhe (Epische Gruft Level 30)": 1,
-        "Minotaurus-Truhe (Epische Gruft Level 30)": 1
+        "Geflochtene Truhe (Epische Gruft Level 25)": 1,
+        "Truhe des Priesters (Epische Gruft Level 25)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
+        "Truhe der Festung der Verfluchten (Festung Level 25)": 2,
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1178,12 +1178,12 @@
       "power": 997548055,
       "tower": 0,
       "chests": {
-        "Infernale Truhe (Gruft Level 25)": 1,
+        "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 1,
-        "Sandtruhe (Gruft Level 25)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
+        "Infernale Truhe (Gruft Level 25)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 1
       },
       "silver": 0,
@@ -1296,22 +1296,22 @@
       "power": 419306280,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 5,
+        "Steintruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 4,
         "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Orks (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 25)": 2,
+        "Infernale Truhe (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 2,
         "Vergessene Truhe (Gruft Level 25)": 5,
         "Trillium-Truhe (Epische Gruft Level 30)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 18,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 14,
-        "Sandtruhe (Gruft Level 25)": 1,
-        "Truhe der Orks (Gruft Level 20)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Infernale Truhe (Gruft Level 25)": 1,
-        "Steintruhe (Gruft Level 25)": 1,
-        "Truhe der Kobra (Gruft Level 25)": 2
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 14
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1331,8 +1331,8 @@
       "tower": 0,
       "chests": {
         "Steintruhe (Gruft Level 25)": 1,
-        "Infernale Truhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
+        "Infernale Truhe (Gruft Level 25)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1
       },
       "silver": 0,
@@ -1356,6 +1356,7 @@
         "Feuertruhe (Gruft Level 25)": 7,
         "Steintruhe (Gruft Level 25)": 8,
         "Knochentruhe (Gruft Level 25)": 7,
+        "Schneemann-Truhe (Schneemann)": 1,
         "Barbarentruhe (Gruft Level 25)": 3,
         "Schöne Truhe (Gruft Level 25)": 7,
         "Truhe der Maya (Gruft Level 25)": 4,
@@ -1363,17 +1364,16 @@
         "Infernale Truhe (Gruft Level 25)": 7,
         "Truhe der Kobra (Gruft Level 25)": 6,
         "Vergessene Truhe (Gruft Level 25)": 3,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Kobalt-Truhe (Epische Gruft Level 25)": 1,
+        "Skorpion-Truhe (Epische Gruft Level 25)": 1,
         "Trillium-Truhe (Epische Gruft Level 25)": 1,
         "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
+        "Weiße Holztruhe (Epische Gruft Level 25)": 1,
         "Geflochtene Truhe (Epische Gruft Level 20)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 8,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
-        "Weiße Holztruhe (Epische Gruft Level 25)": 1,
-        "Skorpion-Truhe (Epische Gruft Level 25)": 1,
-        "Schneemann-Truhe (Schneemann)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1444,15 +1444,15 @@
       "power": 313607141,
       "tower": 0,
       "chests": {
-        "Knochentruhe (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
-        "Truhe der Festung der Elfen (Festung Level 25)": 25,
-        "Truhe der Festung der Verfluchten (Festung Level 25)": 9,
         "Feuertruhe (Gruft Level 20)": 1,
         "Steintruhe (Gruft Level 25)": 1,
+        "Knochentruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 20)": 2,
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1
+        "Truhe der Festung der Elfen (Festung Level 25)": 25,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
+        "Truhe der Festung der Verfluchten (Festung Level 25)": 9
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1471,10 +1471,10 @@
       "power": 301386129,
       "tower": 0,
       "chests": {
-        "Truhe der epischen Monster (Epischer Trupp der Untoten)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
+        "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 1,
-        "Schöne Truhe (Gruft Level 25)": 1
+        "Truhe der epischen Monster (Epischer Trupp der Untoten)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1512,9 +1512,9 @@
       "power": 257282875,
       "tower": 0,
       "chests": {
-        "Truhe der Kobra (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
@@ -1542,19 +1542,19 @@
         "Truhe der Orks (Gruft Level 20)": 1,
         "Infernale Truhe (Gruft Level 20)": 1,
         "Truhe der Kobra (Gruft Level 20)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 6,
-        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 2,
-        "Runentruhe (Lvl. 30-34 Überfallender Runen-Trupp)": 1,
-        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 3,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 2,
-        "Truhe der Festung der Elfen (Festung Level 25)": 7,
-        "Truhe der Festung der Elfen (Festung Level 20)": 1,
+        "Kobalt-Truhe (Epische Gruft Level 25)": 1,
         "Minotaurus-Truhe (Epische Gruft Level 25)": 1,
         "Weiße Holztruhe (Epische Gruft Level 25)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 6,
+        "Truhe der Festung der Elfen (Festung Level 20)": 1,
+        "Truhe der Festung der Elfen (Festung Level 25)": 7,
         "Truhe der alten Bastion (Epische Gruft Level 25)": 1,
-        "Kobalt-Truhe (Epische Gruft Level 25)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 2,
+        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 2,
+        "Runentruhe (Lvl. 30-34 Überfallender Runen-Trupp)": 1,
+        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 3
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1573,9 +1573,9 @@
       "power": 241613561,
       "tower": 0,
       "chests": {
+        "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
-        "Vergessene Truhe (Gruft Level 20)": 1,
-        "Schöne Truhe (Gruft Level 25)": 1
+        "Vergessene Truhe (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1589,44 +1589,22 @@
       "penaltyPercent": null
     },
     {
-      "name": "Gimli",
-      "rank": "Veteran",
-      "power": 226727065,
-      "tower": 1,
-      "chests": {
-        "Feuertruhe (Gruft Level 25)": 1,
-        "Truhe der Kobra (Gruft Level 20)": 3,
-        "Weiße Holztruhe (Epische Gruft Level 20)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1
-      },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 208,
-      "startPower": 226727065,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null
-    },
-    {
       "name": "Vudor SK6",
       "rank": "Veteran",
       "power": 223023715,
       "tower": 1,
       "chests": {
         "Steintruhe (Gruft Level 25)": 10,
+        "Schneemann-Truhe (Schneemann)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 1,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Harpyien-Truhe (Epische Gruft Level 15)": 1,
         "Harpyien-Truhe (Epische Gruft Level 20)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 20)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 1,
-        "Schneemann-Truhe (Schneemann)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1646,10 +1624,10 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 3,
+        "Feuertruhe (Gruft Level 20)": 1,
+        "Schöne Truhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 20)": 3,
-        "Schöne Truhe (Gruft Level 20)": 1,
-        "Feuertruhe (Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1
       },
@@ -1671,14 +1649,14 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
+        "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 3,
         "Knochentruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 2,
         "Truhe der Maya (Gruft Level 25)": 2,
         "Truhe der Kobra (Gruft Level 25)": 1,
-        "Vergessene Truhe (Gruft Level 25)": 3,
-        "Feuertruhe (Gruft Level 25)": 1
+        "Vergessene Truhe (Gruft Level 25)": 3
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1736,6 +1714,7 @@
       "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
+        "Steintruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
@@ -1743,13 +1722,12 @@
         "Infernale Truhe (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Kobalt-Truhe (Epische Gruft Level 15)": 1,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
         "Truhe der Festung der Elfen (Festung Level 15)": 2,
-        "Steintruhe (Gruft Level 20)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 2,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Truhe der Festung der Elfen (Festung Level 20)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1769,15 +1747,15 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 2,
+        "Barbarentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
-        "Truhe der alten Bastion (Epische Gruft Level 30)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 1,
-        "Trillium-Truhe (Epische Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 15)": 2,
-        "Barbarentruhe (Gruft Level 25)": 2,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Trillium-Truhe (Epische Gruft Level 25)": 1,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 15)": 2,
+        "Truhe der alten Bastion (Epische Gruft Level 30)": 1,
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1824,13 +1802,13 @@
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
+        "Knochentruhe (Gruft Level 15)": 1,
+        "Truhe der Orks (Gruft Level 15)": 1,
+        "Truhe der Kobra (Gruft Level 15)": 1,
         "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 15,
-        "Knochentruhe (Gruft Level 15)": 1,
-        "Truhe der Kobra (Gruft Level 15)": 1,
-        "Truhe der Orks (Gruft Level 15)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 15
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1846,22 +1824,22 @@
     {
       "name": "Que",
       "rank": "Veteran",
-      "hero_level": 210,
       "power": 128599005,
-      "startPower": 128599005,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 2
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 210,
+      "startPower": 128599005,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "AyBars",
@@ -1899,8 +1877,8 @@
       "power": 108941305,
       "tower": 0,
       "chests": {
-        "Vergessene Truhe (Gruft Level 25)": 2,
         "Knochentruhe (Gruft Level 25)": 1,
+        "Vergessene Truhe (Gruft Level 25)": 2,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
@@ -1922,20 +1900,20 @@
       "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
+        "Feuertruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 20)": 2,
         "Schöne Truhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 25)": 2,
         "Truhe der Orks (Gruft Level 25)": 1,
+        "Infernale Truhe (Gruft Level 20)": 2,
         "Truhe der Kobra (Gruft Level 20)": 2,
         "Vergessene Truhe (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
-        "Infernale Truhe (Gruft Level 20)": 2,
-        "Feuertruhe (Gruft Level 20)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1972,21 +1950,15 @@
     {
       "name": "Lily",
       "rank": "Veteran",
-      "hero_level": 149,
       "power": 88936276,
-      "startPower": 88936276,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 20)": 2,
         "Steintruhe (Gruft Level 20)": 2,
         "Knochentruhe (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 20)": 1,
+        "Infernale Truhe (Gruft Level 20)": 2,
+        "Truhe der Kobra (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 20)": 1,
         "Minotaurus-Truhe (Epische Gruft Level 20)": 3,
         "Titanstahl-Truhe (Epische Gruft Level 20)": 1,
@@ -1995,12 +1967,18 @@
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 3,
         "Truhe der Verfluchten (Epische Gruft Level 20)": 1,
         "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1,
-        "Infernale Truhe (Gruft Level 20)": 2,
-        "Truhe der Kobra (Gruft Level 20)": 1
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 149,
+      "startPower": 88936276,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "Xaxa",
@@ -2009,7 +1987,10 @@
       "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 8,
+        "Sandtruhe (Gruft Level 15)": 1,
+        "Feuertruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1,
+        "Knochentruhe (Gruft Level 15)": 1,
         "Barbarentruhe (Gruft Level 15)": 2,
         "Schöne Truhe (Gruft Level 15)": 2,
         "Truhe der Maya (Gruft Level 15)": 2,
@@ -2018,10 +1999,7 @@
         "Vergessene Truhe (Gruft Level 15)": 3,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 2,
         "Truhe der Festung der Elfen (Festung Level 20)": 4,
-        "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": 1,
-        "Feuertruhe (Gruft Level 15)": 1,
-        "Sandtruhe (Gruft Level 15)": 1,
-        "Knochentruhe (Gruft Level 15)": 1
+        "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2041,9 +2019,9 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 2,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2059,21 +2037,21 @@
     {
       "name": "ASLAN BİNİCİSİ",
       "rank": "Veteran",
-      "hero_level": 155,
       "power": 83021862,
-      "startPower": 83021862,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 1
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 155,
+      "startPower": 83021862,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "Aurora",
@@ -2104,17 +2082,17 @@
       "power": 68810251,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 20)": 2,
         "Infernale Truhe (Gruft Level 20)": 1,
         "Truhe der Kobra (Gruft Level 15)": 1,
-        "Truhe der Festung der Elfen (Festung Level 15)": 1,
         "Truhe der Kobra (Gruft Level 20)": 1,
-        "Sandtruhe (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 15)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Truhe der Festung der Elfen (Festung Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2130,30 +2108,30 @@
     {
       "name": "Vudorr",
       "rank": "Veteran",
-      "hero_level": 113,
       "power": 48886748,
-      "startPower": 48886748,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
+        "Sandtruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 20)": 2,
+        "Infernale Truhe (Gruft Level 20)": 1,
         "Truhe der Kobra (Gruft Level 20)": 2,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 3,
         "Truhe der Festung der Elfen (Festung Level 15)": 11,
-        "Sandtruhe (Gruft Level 20)": 1,
-        "Infernale Truhe (Gruft Level 20)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 6,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Truhe der Festung der Elfen (Festung Level 20)": 6
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 113,
+      "startPower": 48886748,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "LORD MOSQUITÉ",
@@ -2181,8 +2159,8 @@
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 2,
         "Knochentruhe (Gruft Level 20)": 1,
-        "Truhe der Festung der Verfluchten (Festung Level 20)": 1,
-        "Minotaurus-Truhe (Epische Gruft Level 15)": 1
+        "Minotaurus-Truhe (Epische Gruft Level 15)": 1,
+        "Truhe der Festung der Verfluchten (Festung Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2202,8 +2180,8 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 2,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 20)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 2
       },
       "silver": 0,
@@ -2232,11 +2210,14 @@
         "Infernale Truhe (Gruft Level 20)": 4,
         "Truhe der Kobra (Gruft Level 20)": 5,
         "Vergessene Truhe (Gruft Level 20)": 1,
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Barbarentruhe (Epische Gruft Level 20)": 1,
         "Harpyien-Truhe (Epische Gruft Level 20)": 1,
         "Trillium-Truhe (Epische Gruft Level 15)": 1,
+        "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
         "Skarabäus-Truhe (Epische Gruft Level 20)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 20)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 5,
         "Truhe des Priesters (Epische Gruft Level 20)": 1,
@@ -2245,10 +2226,7 @@
         "Truhe der Festung der Elfen (Festung Level 15)": 5,
         "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1,
         "Truhe der Festung der Verfluchten (Festung Level 20)": 1,
-        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 5,
-        "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 5
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2267,6 +2245,7 @@
       "power": 9636273,
       "tower": 1,
       "chests": {
+        "Sandtruhe (Gruft Level 15)": 1,
         "Feuertruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1,
         "Knochentruhe (Gruft Level 15)": 2,
@@ -2275,11 +2254,10 @@
         "Truhe der Maya (Gruft Level 15)": 1,
         "Truhe der Orks (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 15)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Sandtruhe (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 15)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2377,14 +2355,14 @@
         "Barbarentruhe (Gruft Level 15)": 1,
         "Schöne Truhe (Gruft Level 15)": 1,
         "Truhe der Maya (Gruft Level 15)": 1,
-        "Truhe der Kobra (Gruft Level 20)": 1,
         "Infernale Truhe (Gruft Level 20)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 1,
-        "Truhe der Festung der Verfluchten (Festung Level 25)": 1,
-        "Truhe der Festung der Elfen (Festung Level 15)": 1,
+        "Truhe der Kobra (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 15)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Truhe der Festung der Elfen (Festung Level 15)": 1,
+        "Truhe der Festung der Elfen (Festung Level 20)": 1,
+        "Truhe der Festung der Verfluchten (Festung Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2420,15 +2398,15 @@
       "power": 9305672,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 15)": 1,
+        "Feuertruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1,
         "Knochentruhe (Gruft Level 15)": 1,
         "Barbarentruhe (Gruft Level 15)": 1,
         "Truhe der Kobra (Gruft Level 15)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Sandtruhe (Gruft Level 15)": 1,
-        "Feuertruhe (Gruft Level 15)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2447,11 +2425,11 @@
       "power": 260573371,
       "tower": 0,
       "chests": {
-        "Schöne Truhe (Gruft Level 25)": 2,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
-        "Kobalt-Truhe (Epische Gruft Level 30)": 1,
         "Steintruhe (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1
+        "Schöne Truhe (Gruft Level 25)": 2,
+        "Truhe der Maya (Gruft Level 25)": 1,
+        "Kobalt-Truhe (Epische Gruft Level 30)": 1,
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-15",
@@ -2480,5 +2458,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-16T17:44:48.699Z"
+  "lastUpdated": "2026-12-17T10:51:54.920Z"
 }
