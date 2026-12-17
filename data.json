@@ -2445,30 +2445,36 @@
     {
       "name": "Xetlac",
       "rank": "Offizier",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
       "power": 1018469745,
-      "startPower": 1018469745,
-      "hero_level": 377,
+      "tower": 0,
+      "chests": {},
+      "silver": 0,
+      "joinDate": "2026-12-17",
       "prevPower": 0,
       "activeDays": 28,
       "customGoal": null,
-      "joinDate": "2026-12-17"
+      "hero_level": 377,
+      "startPower": 1018469745,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "goalCyclesLeft": 0
     },
     {
       "name": "Kaz1",
-      "rank": "Offizier",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
+      "rank": "Soldat",
+      "hero_level": 106,
       "power": 35429091,
       "startPower": 35429091,
-      "hero_level": 106,
-      "prevPower": 0,
-      "activeDays": 28,
+      "tower": 0,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
       "customGoal": null,
-      "joinDate": "2026-12-17"
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-17",
+      "chests": {},
+      "bankedTowerPoints": 0,
+      "growth": 0
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2486,5 +2492,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-17T10:51:54.920Z"
+  "lastUpdated": "2026-12-17T11:04:06.998Z"
 }
