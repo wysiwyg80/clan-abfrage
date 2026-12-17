@@ -2455,6 +2455,20 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-17"
+    },
+    {
+      "name": "Kaz1",
+      "rank": "Offizier",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 35429091,
+      "startPower": 35429091,
+      "hero_level": 106,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-17"
     }
   ],
   "evalStartDate": "2026-12-13",
