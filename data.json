@@ -2592,7 +2592,9 @@
     {
       "name": "TruerayTheOG",
       "rank": "Veteran",
-      "chests": {},
+      "chests": {
+        "Sandtruhe (Gruft Level 25)": 1
+      },
       "tower": 0,
       "silver": 0,
       "power": 206419405,
