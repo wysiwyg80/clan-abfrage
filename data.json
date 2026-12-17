@@ -2441,6 +2441,20 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null
+    },
+    {
+      "name": "Xetlac",
+      "rank": "Offizier",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 1018469745,
+      "startPower": 1018469745,
+      "hero_level": 377,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-17"
     }
   ],
   "evalStartDate": "2026-12-13",
