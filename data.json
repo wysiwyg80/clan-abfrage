@@ -2574,6 +2574,20 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-17"
+    },
+    {
+      "name": "K A Ğ A N",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 5125553,
+      "startPower": 5125553,
+      "hero_level": 48,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-17"
     }
   ],
   "evalStartDate": "2026-12-13",
