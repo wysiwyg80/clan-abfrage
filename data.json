@@ -2443,6 +2443,20 @@
       "chests": {},
       "bankedTowerPoints": 0,
       "growth": 0
+    },
+    {
+      "name": "Bär",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 388646351,
+      "startPower": 388646351,
+      "hero_level": 241,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-17"
     }
   ],
   "evalStartDate": "2026-12-13",
