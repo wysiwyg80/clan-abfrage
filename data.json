@@ -2336,7 +2336,9 @@
       "rank": "Soldat",
       "power": 91896373,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
