@@ -2540,7 +2540,9 @@
       "rank": "Offizier",
       "power": 1018469745,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Barbarentruhe (Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-17",
       "prevPower": 0,
