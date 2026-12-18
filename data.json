@@ -1421,7 +1421,8 @@
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 3,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 4,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Sandtruhe (Gruft Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
