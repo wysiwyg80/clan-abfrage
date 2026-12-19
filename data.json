@@ -896,6 +896,10 @@
     "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
       "points": 0,
       "firstSeen": "2026-11-09"
+    },
+    "Eistruhe (Eis)": {
+      "points": 0,
+      "firstSeen": "2026-12-19"
     }
   },
   "clanData": [
@@ -2628,7 +2632,8 @@
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 20,
         "Truhe der Festung der Elfen (Festung Level 30)": 20,
         "Basilisken-Truhe (Epischer-Basilisk-Trupp)": 2,
-        "Steintruhe (Gruft Level 25)": 2
+        "Steintruhe (Gruft Level 25)": 2,
+        "Eistruhe (Eis)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-17",
