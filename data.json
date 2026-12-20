@@ -2491,7 +2491,7 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 20)": 1,
         "Tartaros-Truhe (Gruft von Tartaros Level 15)": 1,
-        "Tartaros-Truhe (Gruft von Tartaros Level 20)": 13,
+        "Tartaros-Truhe (Gruft von Tartaros Level 20)": 11,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 7,
         "Truhe des Priesters (Epische Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 2,
@@ -2909,24 +2909,23 @@
       "penaltyPercent": null
     },
     {
-      "name": "K A Ğ A N",
+      "name": "K A Ǧ A N",
       "rank": "Soldat",
-      "power": 5125553,
-      "tower": 0,
-      "chests": {
-        "Truhe der Kobra (Gruft Level 15)": 1,
-        "Tartaros-Truhe (Gruft von Tartaros Level 15)": 1
-      },
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
       "hero_level": 48,
+      "power": 5125553,
       "startPower": 5125553,
-      "goalCyclesLeft": 0,
+      "tower": 0,
+      "silver": 0,
       "individualGoal": null,
-      "penaltyPercent": null
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-17",
+      "chests": {
+        "Truhe der Kobra (Gruft Level 15)": 1
+      },
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "TruerayTheOG",
@@ -2985,5 +2984,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-20T20:36:40.171Z"
+  "lastUpdated": "2026-12-20T20:50:29.982Z"
 }
