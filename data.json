@@ -1314,16 +1314,8 @@
     {
       "name": "Cologne am Rhein",
       "rank": "Soldat",
-      "hero_level": 254,
       "power": 443794985,
-      "startPower": 443794985,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 4,
@@ -1349,8 +1341,16 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
         "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 254,
+      "startPower": 443794985,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "Babsi 3",
@@ -2592,16 +2592,8 @@
     {
       "name": "Bayernbua",
       "rank": "Veteran",
-      "hero_level": 123,
       "power": 143571161,
-      "startPower": 143571161,
       "tower": 0,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Holztruhe (Bank)": 9,
         "Bronzetruhe (Bank)": 3,
@@ -2639,8 +2631,16 @@
         "Truhe des Hauses des Schreckens (Epische Gruft Level 15)": 1,
         "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 123,
+      "startPower": 143571161,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "ANZ",
@@ -2909,7 +2909,7 @@
       "penaltyPercent": null
     },
     {
-      "name": "K A Ǧ A N",
+      "name": "K A Ğ A N",
       "rank": "Soldat",
       "hero_level": 48,
       "power": 5125553,
@@ -2984,5 +2984,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-20T20:50:29.982Z"
+  "lastUpdated": "2026-12-20T20:52:42.432Z"
 }
