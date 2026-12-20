@@ -1052,7 +1052,8 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 6,
         "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 238,
-        "Steintruhe (Gruft Level 25)": 1
+        "Steintruhe (Gruft Level 25)": 1,
+        "Gladiatorentruhe (Arena)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
