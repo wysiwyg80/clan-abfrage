@@ -2352,7 +2352,8 @@
         "Barbarentruhe (Gruft Level 20)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 2
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 2,
+        "Vergessene Truhe (Gruft Level 20)": 1
       },
       "bankedTowerPoints": 0,
       "growth": 0
