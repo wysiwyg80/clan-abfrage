@@ -1921,7 +1921,9 @@
       "rank": "Veteran",
       "power": 797882907,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-17",
       "prevPower": 0,
