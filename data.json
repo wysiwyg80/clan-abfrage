@@ -1333,7 +1333,7 @@
       "name": "Biin",
       "rank": "Veteran",
       "power": 313607141,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 2,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
@@ -1747,7 +1747,7 @@
       "name": "Xaxa",
       "rank": "Offizier",
       "power": 88197101,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 15)": 1,
         "Knochentruhe (Gruft Level 15)": 1,
@@ -1830,7 +1830,7 @@
       "name": "Eyvening",
       "rank": "Veteran",
       "power": 68810251,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Steintruhe (Gruft Level 20)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
