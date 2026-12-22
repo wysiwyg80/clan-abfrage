@@ -1809,7 +1809,8 @@
       "chests": {
         "Barbarentruhe (Gruft Level 20)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "growth": 0,
       "silver": 0,
