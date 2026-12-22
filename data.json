@@ -2071,7 +2071,9 @@
       "rank": "Veteran",
       "power": 206419405,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Feuertruhe (Gruft Level 25)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-17",
       "prevPower": 0,
