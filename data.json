@@ -1761,7 +1761,9 @@
       "rank": "Veteran",
       "power": 48886748,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Vergessene Truhe (Gruft Level 20)": 1
+      },
       "growth": 0,
       "silver": 0,
       "joinDate": "2026-12-13",
