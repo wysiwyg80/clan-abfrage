@@ -1239,7 +1239,8 @@
         "Schneemann-Truhe (Schneemann)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 2,
         "Trillium-Truhe (Epische Gruft Level 30)": 2,
-        "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1
+        "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1,
+        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1
       },
       "growth": 0,
       "silver": 0,
