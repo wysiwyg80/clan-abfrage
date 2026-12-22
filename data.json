@@ -1519,7 +1519,9 @@
       "rank": "Veteran",
       "power": 142640741,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Sandtruhe (Gruft Level 25)": 1
+      },
       "growth": 0,
       "silver": 0,
       "joinDate": "2026-12-13",
