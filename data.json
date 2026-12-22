@@ -1715,7 +1715,8 @@
         "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 1,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1,
         "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "growth": 0,
       "silver": 0,
