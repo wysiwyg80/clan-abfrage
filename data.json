@@ -2248,9 +2248,17 @@
     },
     {
       "name": "Akinohn",
-      "rank": "Veteran",
+      "rank": "Vorgesetzter",
+      "hero_level": 328,
       "power": 797882907,
+      "startPower": 797882907,
       "tower": 0,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-17",
       "chests": {
         "Briareus-Truhe (Epischer-Briareus-Trupp)": 1,
         "Infernotruhe (Heldenhafte Monster Level 40)": 1,
@@ -2266,17 +2274,8 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 3,
         "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 328,
-      "startPower": 797882907,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "K A Ğ A N",
@@ -2342,5 +2341,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-22T20:39:05.300Z"
+  "lastUpdated": "2026-12-22T20:44:11.698Z"
 }
