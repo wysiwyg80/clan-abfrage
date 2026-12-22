@@ -1175,7 +1175,7 @@
       "name": "Cologne am Rhein",
       "rank": "Soldat",
       "power": 443794985,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schneemann-Truhe (Schneemann)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
@@ -1708,7 +1708,7 @@
       "name": "Orodrafin",
       "rank": "Veteran",
       "power": 97985282,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Steintruhe (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 2,
@@ -1919,7 +1919,7 @@
       "name": "Keratius",
       "rank": "Veteran",
       "power": 33296766,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 20)": 1,
