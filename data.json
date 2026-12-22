@@ -1711,7 +1711,9 @@
       "rank": "Veteran",
       "power": 33584271,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Minotaurus-Truhe (Epische Gruft Level 20)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-13",
       "prevPower": 0,
