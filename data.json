@@ -1989,7 +1989,9 @@
       "rank": "Veteran",
       "power": 388646351,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Schneemann-Truhe (Schneemann)": 1
+      },
       "growth": 0,
       "silver": 0,
       "joinDate": "2026-12-16",
