@@ -930,7 +930,9 @@
       "rank": "Vorgesetzter",
       "power": 1339171310,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 1
+      },
       "growth": 0,
       "silver": 0,
       "joinDate": "2026-12-13",
