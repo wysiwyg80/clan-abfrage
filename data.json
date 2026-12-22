@@ -2039,7 +2039,9 @@
       "rank": "Offizier",
       "power": 1018469745,
       "tower": 0,
-      "chests": {},
+      "chests": {
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 1
+      },
       "silver": 0,
       "joinDate": "2026-12-17",
       "prevPower": 0,
