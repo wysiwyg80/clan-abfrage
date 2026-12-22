@@ -1897,23 +1897,22 @@
     {
       "name": "Floyergus 2",
       "rank": "Veteran",
+      "hero_level": 122,
       "power": 33584271,
-      "tower": 0,
+      "startPower": 33584271,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 122,
-      "startPower": 33584271,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "Keratius",
@@ -2249,16 +2248,8 @@
     {
       "name": "Akinohn",
       "rank": "Vorgesetzter",
-      "hero_level": 328,
       "power": 797882907,
-      "startPower": 797882907,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-17",
       "chests": {
         "Briareus-Truhe (Epischer-Briareus-Trupp)": 1,
         "Infernotruhe (Heldenhafte Monster Level 40)": 1,
@@ -2274,8 +2265,16 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 3,
         "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1
       },
-      "bankedTowerPoints": 0,
-      "growth": 0
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-17",
+      "customGoal": null,
+      "hero_level": 328,
+      "startPower": 797882907,
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "K A Ğ A N",
@@ -2328,30 +2327,36 @@
     {
       "name": "Crazy Wolf u Babsi",
       "rank": "Veteran",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
       "power": 1168329095,
-      "startPower": 1168329095,
-      "hero_level": 383,
+      "tower": 0,
+      "chests": {},
+      "silver": 0,
+      "joinDate": "2026-12-22",
       "prevPower": 0,
       "activeDays": 28,
       "customGoal": null,
-      "joinDate": "2026-12-22"
+      "hero_level": 383,
+      "startPower": 1168329095,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "goalCyclesLeft": 0
     },
     {
       "name": "Babsi",
       "rank": "Offizier",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
       "power": 1279469215,
-      "startPower": 1279469215,
-      "hero_level": 377,
+      "tower": 0,
+      "chests": {},
+      "silver": 0,
+      "joinDate": "2026-12-22",
       "prevPower": 0,
       "activeDays": 28,
       "customGoal": null,
-      "joinDate": "2026-12-22"
+      "hero_level": 377,
+      "startPower": 1279469215,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "goalCyclesLeft": 0
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2369,5 +2374,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-22T20:44:11.698Z"
+  "lastUpdated": "2026-12-22T21:01:43.542Z"
 }
