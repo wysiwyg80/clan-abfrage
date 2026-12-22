@@ -1511,7 +1511,7 @@
       "name": "Eldriel",
       "rank": "Veteran",
       "power": 196575086,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Maya (Gruft Level 20)": 1
       },
@@ -1596,7 +1596,7 @@
       "name": "Arik",
       "rank": "Veteran",
       "power": 142640741,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 20)": 1,
@@ -2003,7 +2003,7 @@
       "name": "Ria",
       "rank": "Veteran",
       "power": 6300894,
-      "tower": 0,
+      "tower": 1,
       "chests": {},
       "growth": 0,
       "silver": 0,
