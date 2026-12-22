@@ -1402,7 +1402,7 @@
       "name": "ICHNOS",
       "rank": "Veteran",
       "power": 257282875,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Feuertruhe (Gruft Level 20)": 1,
@@ -1424,7 +1424,7 @@
       "name": "Granidred",
       "rank": "Veteran",
       "power": 249733641,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schneemann-Truhe (Schneemann)": 1,
         "Barbarentruhe (Gruft Level 20)": 1,
@@ -1572,7 +1572,7 @@
       "name": "Maginad",
       "rank": "Veteran",
       "power": 148296133,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
@@ -2281,7 +2281,7 @@
       "name": "K A Ğ A N",
       "rank": "Soldat",
       "power": 5125553,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schöne Truhe (Gruft Level 15)": 2,
         "Infernale Truhe (Gruft Level 15)": 1
@@ -2301,7 +2301,7 @@
       "name": "TruerayTheOG",
       "rank": "Veteran",
       "power": 206419405,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 1,
