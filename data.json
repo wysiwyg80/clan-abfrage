@@ -1448,7 +1448,7 @@
       "name": "Gran Rex",
       "rank": "Veteran",
       "power": 241613561,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Barbarentruhe (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
@@ -1530,7 +1530,7 @@
       "name": "King Slayer",
       "rank": "Veteran",
       "power": 173469768,
-      "tower": 0,
+      "tower": 1,
       "chests": {},
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1774,7 +1774,7 @@
       "name": "KX CP",
       "rank": "Veteran",
       "power": 86756145,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Barbarentruhe (Gruft Level 20)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
@@ -1965,7 +1965,7 @@
       "name": "Ariswyn",
       "rank": "Veteran",
       "power": 9636273,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Maya (Gruft Level 15)": 1
       },
@@ -2075,7 +2075,7 @@
       "name": "travelling wilburys",
       "rank": "Soldat",
       "power": 79598145,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 1,
@@ -2101,7 +2101,7 @@
       "name": "cp banner",
       "rank": "Soldat",
       "power": 13214850,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Maya (Gruft Level 15)": 1
       },
@@ -2120,7 +2120,7 @@
       "name": "Arashigore",
       "rank": "Soldat",
       "power": 9305672,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 15)": 1
