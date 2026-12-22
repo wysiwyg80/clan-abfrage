@@ -992,7 +992,7 @@
       "name": "Meztigrel",
       "rank": "Vorgesetzter",
       "power": 690368221,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 2,
         "Truhe der Orks (Gruft Level 25)": 1,
@@ -1014,7 +1014,7 @@
       "name": "WYSIWYG",
       "rank": "Vorgesetzter",
       "power": 431333155,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Kobra (Gruft Level 25)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
@@ -1089,7 +1089,7 @@
       "name": "naked tiger",
       "rank": "Veteran",
       "power": 997548055,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
@@ -1852,7 +1852,7 @@
       "name": "Vudorr",
       "rank": "Veteran",
       "power": 48886748,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
@@ -2052,7 +2052,7 @@
       "name": "ANZ",
       "rank": "Soldat",
       "power": 91896373,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
