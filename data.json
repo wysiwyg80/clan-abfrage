@@ -2133,7 +2133,8 @@
       "power": 6494809,
       "tower": 0,
       "chests": {
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
