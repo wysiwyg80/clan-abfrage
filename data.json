@@ -1550,7 +1550,8 @@
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 1,
-        "Infernale Truhe (Gruft Level 20)": 2
+        "Infernale Truhe (Gruft Level 20)": 2,
+        "Knochentruhe (Gruft Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
