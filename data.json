@@ -2097,23 +2097,23 @@
     },
     {
       "name": "Floyergus 2",
-      "rank": "Veteran",
+      "rank": "Soldat",
+      "hero_level": 122,
       "power": 33584271,
+      "startPower": 33584271,
       "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 122,
-      "startPower": 33584271,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "Keratius",
@@ -2200,24 +2200,23 @@
     },
     {
       "name": "Ironwind",
-      "rank": "Veteran",
+      "rank": "Soldat",
+      "hero_level": 61,
       "power": 6494809,
+      "startPower": 6494809,
       "tower": 0,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 61,
-      "startPower": 6494809,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "growth": 0
     },
     {
       "name": "Ria",
@@ -2689,5 +2688,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-24T13:22:23.479Z"
+  "lastUpdated": "2026-12-24T13:23:59.653Z"
 }
