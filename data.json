@@ -2673,6 +2673,20 @@
       "individualGoal": null,
       "penaltyPercent": null,
       "bankedTowerPoints": 0
+    },
+    {
+      "name": "Thetandis",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 474270,
+      "startPower": 474270,
+      "hero_level": 20,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-25"
     }
   ],
   "evalStartDate": "2026-12-13",
