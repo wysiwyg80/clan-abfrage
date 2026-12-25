@@ -2532,33 +2532,6 @@
       "bankedTowerPoints": 50
     },
     {
-      "name": "Kaz1",
-      "rank": "Soldat",
-      "power": 35429091,
-      "tower": 0,
-      "chests": {
-        "Feuertruhe (Gruft Level 15)": 1,
-        "Knochentruhe (Gruft Level 15)": 1,
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
-        "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 1
-      },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "customGoal": null,
-      "hero_level": 106,
-      "startPower": 35429091,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
-    },
-    {
       "name": "Bär",
       "rank": "Veteran",
       "power": 388646351,
@@ -2785,5 +2758,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-25T16:50:32.417Z"
+  "lastUpdated": "2026-12-25T19:20:41.695Z"
 }
