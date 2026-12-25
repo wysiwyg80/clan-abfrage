@@ -919,7 +919,9 @@
       "chests": {
         "Schneemann-Truhe (Schneemann)": 3,
         "Schöne Truhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 25)": 2,
         "Infernale Truhe (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
@@ -928,9 +930,7 @@
         "Seltene Truhe des Wohlstands (Clan-Wohlstand)": 2,
         "Truhe der Festung der Elfen (Festung Level 30)": 43,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 2,
-        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 2,
-        "Truhe der Maya (Gruft Level 25)": 2,
-        "Truhe der Kobra (Gruft Level 25)": 1
+        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-12",
@@ -942,7 +942,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Rysiek121",
@@ -992,7 +993,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Riyash",
@@ -1002,18 +1004,18 @@
       "chests": {
         "Sandtruhe (Gruft Level 25)": 2,
         "Feuertruhe (Gruft Level 25)": 2,
+        "Knochentruhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 2,
         "Truhe der Kobra (Gruft Level 25)": 2,
         "Vergessene Truhe (Gruft Level 25)": 4,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Harpyien-Truhe (Epische Gruft Level 35)": 2,
+        "Weiße Holztruhe (Epische Gruft Level 35)": 1,
         "Aufgegebene Truhe (Epische Gruft Level 35)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 6,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 562,
-        "Truhe der Maya (Gruft Level 25)": 1,
-        "Knochentruhe (Gruft Level 25)": 1,
-        "Weiße Holztruhe (Epische Gruft Level 35)": 1
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 562
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1025,7 +1027,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Meztigrel",
@@ -1051,7 +1054,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "WYSIWYG",
@@ -1063,6 +1067,8 @@
         "Feuertruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 25)": 2,
+        "Schöne Truhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1,
@@ -1075,10 +1081,8 @@
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
         "Truhe der Festung der Elfen (Festung Level 30)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
-        "Schöne Truhe (Gruft Level 25)": 1,
-        "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 1
+        "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 1,
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1089,7 +1093,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Explorer",
@@ -1110,13 +1115,13 @@
         "Vergessene Truhe (Gruft Level 25)": 3,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Fenrirs Truhe (Epischer Fenrir-Trupp)": 1,
+        "Skarabäus-Truhe (Epische Gruft Level 25)": 1,
         "Weiße Holztruhe (Epische Gruft Level 30)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 5,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 3,
         "Truhe der Festung der Elfen (Festung Level 20)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
-        "Skarabäus-Truhe (Epische Gruft Level 25)": 1
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1128,7 +1133,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Tanmisis",
@@ -1148,7 +1154,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "naked tiger",
@@ -1176,7 +1183,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Riyash IV",
@@ -1188,6 +1196,7 @@
         "Feuertruhe (Gruft Level 25)": 5,
         "Steintruhe (Gruft Level 25)": 2,
         "Knochentruhe (Gruft Level 25)": 2,
+        "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 5,
         "Truhe der Maya (Gruft Level 25)": 4,
         "Truhe der Orks (Gruft Level 25)": 2,
@@ -1199,10 +1208,9 @@
         "Trillium-Truhe (Epische Gruft Level 35)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
-        "Alte Truhe eines Kriegers (Epische Gruft Level 35)": 1,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 304,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 3,
-        "Barbarentruhe (Gruft Level 25)": 1
+        "Alte Truhe eines Kriegers (Epische Gruft Level 35)": 1,
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 304
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1214,7 +1222,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Magellan",
@@ -1253,7 +1262,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Cologne am Rhein",
@@ -1266,6 +1276,7 @@
         "Schneemann-Truhe (Schneemann)": 4,
         "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 3,
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 3,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Truhe des Händlers (Söldner-Börse)": 1,
@@ -1273,8 +1284,7 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
-        "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1
+        "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1285,7 +1295,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Babsi 3",
@@ -1324,7 +1335,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "DRACULA",
@@ -1332,6 +1344,7 @@
       "power": 418610635,
       "tower": 0,
       "chests": {
+        "Eistruhe (Eis)": 1,
         "Steintruhe (Gruft Level 25)": 27,
         "Knochentruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 3,
@@ -1342,8 +1355,7 @@
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 8,
         "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 2,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2,
-        "Eistruhe (Eis)": 1
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2
       },
       "growth": 0,
       "silver": 0,
@@ -1354,7 +1366,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Augustinus",
@@ -1370,6 +1383,7 @@
         "Barbarentruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 20)": 1,
+        "Schöne Truhe (Gruft Level 25)": 2,
         "Truhe der Maya (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 1,
@@ -1385,8 +1399,7 @@
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 5,
         "Seltene Truhe des Wohlstands (Clan-Wohlstand)": 3,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 3,
-        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 3,
-        "Schöne Truhe (Gruft Level 25)": 2
+        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 3
       },
       "growth": 0,
       "silver": 0,
@@ -1397,7 +1410,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Auzar",
@@ -1427,7 +1441,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Riyash III",
@@ -1451,7 +1466,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Biin",
@@ -1466,6 +1482,7 @@
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 25)": 3,
         "Truhe der Orks (Gruft Level 25)": 2,
+        "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 2,
         "Vergessene Truhe (Gruft Level 25)": 4,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
@@ -1476,11 +1493,10 @@
         "Truhe der Elfen (Heldenhafte Monster Level 17)": 3,
         "Truhe der Elfen (Heldenhafte Monster Level 22)": 1,
         "Truhe der Festung der Elfen (Festung Level 25)": 12,
+        "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": 1,
         "Truhe der Festung der Verfluchten (Festung Level 25)": 6,
         "Truhe der Verfluchten (Heldenhafte Monster Level 18)": 1,
-        "Truhe der Verfluchten (Heldenhafte Monster Level 23)": 1,
-        "Infernale Truhe (Gruft Level 25)": 1,
-        "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": 1
+        "Truhe der Verfluchten (Heldenhafte Monster Level 23)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1491,7 +1507,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Maem",
@@ -1521,7 +1538,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Dalas",
@@ -1530,6 +1548,7 @@
       "tower": 0,
       "chests": {
         "Steintruhe (Gruft Level 25)": 2,
+        "Schneemann-Truhe (Schneemann)": 1,
         "Schöne Truhe (Gruft Level 25)": 11,
         "Truhe der Maya (Gruft Level 25)": 7,
         "Infernale Truhe (Gruft Level 25)": 8,
@@ -1537,8 +1556,7 @@
         "Fenrirs Truhe (Epischer Fenrir-Trupp)": 2,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 7,
-        "Schneemann-Truhe (Schneemann)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 7
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1550,7 +1568,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "ICHNOS",
@@ -1577,7 +1596,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Granidred",
@@ -1586,6 +1606,7 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 3,
+        "Feuertruhe (Gruft Level 20)": 1,
         "Steintruhe (Gruft Level 20)": 3,
         "Knochentruhe (Gruft Level 20)": 4,
         "Schneemann-Truhe (Schneemann)": 5,
@@ -1599,9 +1620,8 @@
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 3,
-        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 2,
-        "Feuertruhe (Gruft Level 20)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 5
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 5,
+        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1613,7 +1633,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Gran Rex",
@@ -1637,7 +1658,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Vudor SK6",
@@ -1658,7 +1680,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Roula",
@@ -1685,7 +1708,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Eldriel",
@@ -1704,7 +1728,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "King Slayer",
@@ -1739,7 +1764,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "nomad",
@@ -1753,15 +1779,15 @@
         "Knochentruhe (Gruft Level 15)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 15)": 2,
+        "Schöne Truhe (Gruft Level 15)": 1,
+        "Truhe der Maya (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 15)": 1,
         "Truhe der Kobra (Gruft Level 15)": 1,
         "Truhe der Kobra (Gruft Level 20)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 2,
-        "Schöne Truhe (Gruft Level 15)": 1,
-        "Truhe der Maya (Gruft Level 20)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1773,7 +1799,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Maginad",
@@ -1800,7 +1827,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Arik",
@@ -1828,7 +1856,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Frederico Freitas",
@@ -1850,7 +1879,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Que",
@@ -1858,14 +1888,14 @@
       "power": 128599005,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
+        "Infernale Truhe (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 2,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
-        "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
-        "Truhe der Kobra (Gruft Level 25)": 1,
-        "Sandtruhe (Gruft Level 25)": 1,
-        "Infernale Truhe (Gruft Level 25)": 1,
-        "Harpyien-Truhe (Epische Gruft Level 20)": 2
+        "Harpyien-Truhe (Epische Gruft Level 20)": 2,
+        "Jörmungandrs Truhe (Jörmungandr-Shop)": 5
       },
       "growth": 0,
       "silver": 0,
@@ -1876,7 +1906,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Burigas",
@@ -1899,7 +1930,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "SaturdayNightFever",
@@ -1945,7 +1977,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Orodrafin",
@@ -1969,7 +2002,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Lily",
@@ -1986,7 +2020,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Xaxa",
@@ -2030,7 +2065,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "KX CP",
@@ -2054,7 +2090,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Aurora",
@@ -2078,7 +2115,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Eyvening",
@@ -2114,7 +2152,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Vudorr",
@@ -2143,7 +2182,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "LORD MOSQUITÉ",
@@ -2153,6 +2193,7 @@
       "chests": {
         "Steintruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 20)": 1,
+        "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 15)": 1,
@@ -2160,8 +2201,7 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 11,
         "Kobalt-Truhe (Epische Gruft Level 25)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Schneemann-Truhe (Schneemann)": 2
+        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2172,7 +2212,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Floyergus 2",
@@ -2181,13 +2222,13 @@
       "tower": 0,
       "chests": {
         "Goldene Truhe (Bank)": 3,
+        "Knochentruhe (Gruft Level 20)": 1,
+        "Schneemann-Truhe (Schneemann)": 1,
+        "Barbarentruhe (Gruft Level 15)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 3,
         "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Knochentruhe (Gruft Level 20)": 1,
-        "Barbarentruhe (Gruft Level 15)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
-        "Schneemann-Truhe (Schneemann)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2198,7 +2239,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Keratius",
@@ -2221,7 +2263,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Despina",
@@ -2261,7 +2304,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Ariswyn",
@@ -2286,7 +2330,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Ironwind",
@@ -2306,7 +2351,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Ria",
@@ -2314,11 +2360,11 @@
       "power": 6300894,
       "tower": 0,
       "chests": {
-        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Schneemann-Truhe (Schneemann)": 1,
         "Truhe der Kobra (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 15)": 1,
-        "Schneemann-Truhe (Schneemann)": 1
+        "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2329,7 +2375,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Bayernbua",
@@ -2375,7 +2422,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "ANZ",
@@ -2401,7 +2449,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "travelling wilburys",
@@ -2412,6 +2461,7 @@
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
+        "Feuertruhe (Gruft Level 20)": 1,
         "Knochentruhe (Gruft Level 15)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 15)": 1,
@@ -2422,8 +2472,7 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Feuertruhe (Gruft Level 20)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2435,7 +2484,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "cp banner",
@@ -2456,7 +2506,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Arashigore",
@@ -2487,7 +2538,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "ARAGORN",
@@ -2521,7 +2573,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Xetlac",
@@ -2565,7 +2618,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Bär",
@@ -2574,6 +2628,7 @@
       "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
+        "Feuertruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 1,
         "Barbarentruhe (Gruft Level 20)": 2,
         "Schöne Truhe (Gruft Level 15)": 1,
@@ -2581,6 +2636,7 @@
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 15)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
+        "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 20)": 2,
         "Vergessene Truhe (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 20)": 2,
@@ -2589,14 +2645,12 @@
         "Truhe des Händlers (Söldner-Börse)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 16,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 14,
         "Truhe der Festung der Elfen (Festung Level 20)": 1,
         "Truhe der Festung der Elfen (Festung Level 25)": 1,
-        "Truhe der Festung der Elfen (Festung Level 30)": 1,
-        "Feuertruhe (Gruft Level 25)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
-        "Infernale Truhe (Gruft Level 25)": 1
+        "Truhe der Festung der Elfen (Festung Level 30)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2607,7 +2661,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Akinohn",
@@ -2615,6 +2670,7 @@
       "power": 797882907,
       "tower": 0,
       "chests": {
+        "Fenrirs Truhe (Epischer Fenrir-Trupp)": 9,
         "Truhe des Händlers (Söldner-Börse)": 2,
         "Briareus-Truhe (Epischer-Briareus-Trupp)": 1,
         "Infernotruhe (Heldenhafte Monster Level 40)": 1,
@@ -2628,8 +2684,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 2,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 3,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 3,
-        "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1,
-        "Fenrirs Truhe (Epischer Fenrir-Trupp)": 9
+        "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2640,7 +2695,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "K A Ğ A N",
@@ -2666,7 +2722,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "TruerayTheOG",
@@ -2699,7 +2756,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 50,
+      "bonusPoints": 500
     },
     {
       "name": "Crazy Wolf u Babsi",
@@ -2728,9 +2786,9 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 6,
         "Truhe der Verfluchten (Epische Gruft Level 35)": 2,
+        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 6,
         "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 6,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 3,
-        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 6
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 3
       },
       "silver": 0,
       "joinDate": "2026-12-22",
@@ -2742,7 +2800,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     },
     {
       "name": "Babsi",
@@ -2769,8 +2828,8 @@
         "Truhe des Priesters (Epische Gruft Level 35)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 41,
-        "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 2,
-        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 1
+        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 1,
+        "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 2
       },
       "silver": 0,
       "joinDate": "2026-12-22",
@@ -2782,7 +2841,8 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 0,
+      "bonusPoints": 500
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2800,5 +2860,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-25T19:20:41.695Z"
+  "lastUpdated": "2026-12-25T21:55:32.630Z"
 }
