@@ -5,12 +5,760 @@
     "customUrl": ""
   },
   "chestTypeValues": {
-    "Turmbau": {
+    "Sandtruhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Feuertruhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Steintruhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Knochentruhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Schöne Truhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Maya (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Orks (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernale Truhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Kobra (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Vergessene Truhe (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Kobalt-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Harpyien-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-11"
+    },
+    "Skorpion-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Trillium-Truhe (Epische Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-12-14"
+    },
+    "Minotaurus-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Skarabäus-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Titanstahl-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Weiße Holztruhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Aufgegebene Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Geflochtene Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-20"
+    },
+    "Schildkröten-Truhe (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-17"
+    },
+    "Tartaros-Truhe (Gruft von Tartaros Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Zwergen-Werkstatt (Gruft Level 15)": {
+      "points": 15,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Priesters (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Seltene Drachentruhe (Seltene Gruft Level 15)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Festung der Elfen (Festung Level 15)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Verfluchten (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der alten Bastion (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-19"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 15-19)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Alte Truhe eines Kriegers (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-14"
+    },
+    "Truhe des Hauses des Schreckens (Epische Gruft Level 15)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Untoten (Heldenhafte Monster Level 16)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Elfen (Heldenhafte Monster Level 17)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Verfluchten (Heldenhafte Monster Level 18)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Heldenhafte Monster Level 19)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Sandtruhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Feuertruhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Steintruhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Knochentruhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Schöne Truhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Maya (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Orks (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernale Truhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Kobra (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Vergessene Truhe (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Kobalt-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Harpyien-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Skorpion-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Trillium-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Minotaurus-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Skarabäus-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Titanstahl-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Weiße Holztruhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Aufgegebene Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Geflochtene Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernotruhe (Heldenhafte Monster Level 20)": {
+      "points": 0,
+      "firstSeen": "2026-11-18"
+    },
+    "Schildkröten-Truhe (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Tartaros-Truhe (Gruft von Tartaros Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Zwergen-Werkstatt (Gruft Level 20)": {
+      "points": 20,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Priesters (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Seltene Drachentruhe (Seltene Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Festung der Elfen (Festung Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Verfluchten (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der alten Bastion (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Alte Truhe eines Kriegers (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 20-24 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 20–24)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-12-14"
+    },
+    "Truhe der Festung der Verfluchten (Festung Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": {
+      "points": 40,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Untoten (Heldenhafte Monster Level 21)": {
+      "points": 0,
+      "firstSeen": "2026-11-10"
+    },
+    "Truhe der Elfen (Heldenhafte Monster Level 22)": {
+      "points": 0,
+      "firstSeen": "2026-11-20"
+    },
+    "Truhe der Verfluchten (Heldenhafte Monster Level 23)": {
+      "points": 0,
+      "firstSeen": "2026-11-10"
+    },
+    "Barbarentruhe (Heldenhafte Monster Level 24)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Sandtruhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Alte Truhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Feuertruhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Steintruhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Knochentruhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Schöne Truhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Maya (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Orks (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernale Truhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Kobra (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Vergessene Truhe (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Kobalt-Truhe (Epische Gruft Level 25)": {
       "points": 50,
       "firstSeen": "2026-11-09"
     },
-    "Eistruhe (Eis)": {
+    "Barbarentruhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Harpyien-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Skorpion-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Trillium-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Minotaurus-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Skarabäus-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Titanstahl-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Weiße Holztruhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Aufgegebene Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Geflochtene Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernotruhe (Heldenhafte Monster Level 25)": {
       "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Schildkröten-Truhe (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Tartaros-Truhe (Gruft von Tartaros Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Zwergen-Werkstatt (Gruft Level 25)": {
+      "points": 25,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Priesters (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Seltene Drachentruhe (Seltene Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Festung der Elfen (Festung Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Verfluchten (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der alten Bastion (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Alte Truhe eines Kriegers (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 25–29)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Festung der Verfluchten (Festung Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": {
+      "points": 50,
+      "firstSeen": "2026-11-09"
+    },
+    "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Untoten (Heldenhafte Monster Level 26)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Elfen (Heldenhafte Monster Level 27)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Truhe der Verfluchten (Heldenhafte Monster Level 28)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Barbarentruhe (Heldenhafte Monster Level 29)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Schatzkammer der Ahnen (Level 30-34)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Kobalt-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Harpyien-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Skorpion-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Trillium-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Minotaurus-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Skarabäus-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Titanstahl-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Weiße Holztruhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Aufgegebene Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Geflochtene Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernotruhe (Heldenhafte Monster Level 30)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Schildkröten-Truhe (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Tartaros-Truhe (Gruft von Tartaros Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Priesters (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Seltene Drachentruhe (Seltene Gruft Level 30)": {
+      "points": 60,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Festung der Elfen (Festung Level 30)": {
+      "points": 60,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Verfluchten (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der alten Bastion (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Alte Truhe eines Kriegers (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 30-34 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 30–34)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": {
+      "points": 75,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Untoten (Heldenhafte Monster Level 31)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Elfen (Heldenhafte Monster Level 32)": {
+      "points": 0,
+      "firstSeen": "2026-11-10"
+    },
+    "Truhe der Verfluchten (Heldenhafte Monster Level 33)": {
+      "points": 0,
+      "firstSeen": "2026-11-10"
+    },
+    "Barbarentruhe (Heldenhafte Monster Level 34)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Kobalt-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Barbarentruhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Harpyien-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Skorpion-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Trillium-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Minotaurus-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Skarabäus-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Titanstahl-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Weiße Holztruhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Aufgegebene Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Geflochtene Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Infernotruhe (Heldenhafte Monster Level 35)": {
+      "points": 0,
+      "firstSeen": "2026-11-12"
+    },
+    "Schildkröten-Truhe (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Tartaros-Truhe (Gruft von Tartaros Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Priesters (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Verfluchten (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der alten Bastion (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Alte Truhe eines Kriegers (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": {
+      "points": 100,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Untoten (Heldenhafte Monster Level 36)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Truhe der Elfen (Heldenhafte Monster Level 37)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Truhe der Verfluchten (Heldenhafte Monster Level 38)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Barbarentruhe (Heldenhafte Monster Level 39)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Infernotruhe (Heldenhafte Monster Level 40)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 40–44)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 40–44 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Truhe der Untoten (Heldenhafte Monster Level 41)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Truhe der Elfen (Heldenhafte Monster Level 42)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Truhe der Verfluchten (Heldenhafte Monster Level 43)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Barbarentruhe (Heldenhafte Monster Level 44)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Infernotruhe (Heldenhafte Monster Level 45)": {
+      "points": 0,
+      "firstSeen": "2026-11-22"
+    },
+    "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": {
+      "points": 0,
+      "firstSeen": "2026-11-09"
+    },
+    "Eistruhe (Eis)": {
+      "points": 125,
       "firstSeen": "2026-12-19"
     },
     "Holztruhe (Bank)": {
@@ -33,60 +781,8 @@
       "points": 0,
       "firstSeen": "2026-11-09"
     },
-    "Sandtruhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Sandtruhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Sandtruhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Alte Truhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Feuertruhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Feuertruhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Feuertruhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
     "Jack-Reaper-Truhe (Kürbis)": {
       "points": 125,
-      "firstSeen": "2026-11-09"
-    },
-    "Steintruhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Steintruhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Steintruhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Knochentruhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Knochentruhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Knochentruhe (Gruft Level 25)": {
-      "points": 25,
       "firstSeen": "2026-11-09"
     },
     "Schattentruhe (Schattenstadt)": {
@@ -97,100 +793,12 @@
       "points": 0,
       "firstSeen": "2026-12-16"
     },
-    "Barbarentruhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
     "Kürbistruhe (Quelle: Kürbis)": {
       "points": 0,
       "firstSeen": "2026-11-09"
     },
-    "Schöne Truhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Schöne Truhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Schöne Truhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Maya (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Maya (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Maya (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Orks (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Orks (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Orks (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Infernale Truhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Infernale Truhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Infernale Truhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Kobra (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Kobra (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Kobra (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Vergessene Truhe (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Vergessene Truhe (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Vergessene Truhe (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
     "Truhe des Gouverneurs (Geschichte)": {
       "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Schatzkammer der Ahnen (Level 30-34)": {
-      "points": 0,
       "firstSeen": "2026-11-09"
     },
     "Ahnentruhe (Event Aufstieg der Ahnen)": {
@@ -201,49 +809,9 @@
       "points": 125,
       "firstSeen": "2026-11-09"
     },
-    "Kobalt-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Kobalt-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Kobalt-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Kobalt-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Kobalt-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
     "Truhe des Händlers (Söldner-Börse)": {
       "points": 25,
       "firstSeen": "2026-11-17"
-    },
-    "Barbarentruhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
     },
     "Besänftigte Mimic-Truhe (Mimic-Truhe)": {
       "points": 0,
@@ -253,68 +821,8 @@
       "points": 15,
       "firstSeen": "2026-11-09"
     },
-    "Harpyien-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-11"
-    },
-    "Harpyien-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Harpyien-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Harpyien-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Harpyien-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
     "Jörmungandrs Truhe (Jörmungandr-Shop)": {
       "points": 125,
-      "firstSeen": "2026-11-09"
-    },
-    "Skorpion-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Skorpion-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Skorpion-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Skorpion-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Skorpion-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Trillium-Truhe (Epische Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-12-14"
-    },
-    "Trillium-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Trillium-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Trillium-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Trillium-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
       "firstSeen": "2026-11-09"
     },
     "Briareus-Truhe (Epischer-Briareus-Trupp)": {
@@ -325,177 +833,9 @@
       "points": 125,
       "firstSeen": "2026-11-09"
     },
-    "Minotaurus-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Minotaurus-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Minotaurus-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Minotaurus-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Minotaurus-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Skarabäus-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Skarabäus-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Skarabäus-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Skarabäus-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Skarabäus-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Titanstahl-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Titanstahl-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Titanstahl-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Titanstahl-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Titanstahl-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Weiße Holztruhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Weiße Holztruhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Weiße Holztruhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Weiße Holztruhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Weiße Holztruhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Aufgegebene Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Aufgegebene Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Aufgegebene Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Aufgegebene Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Aufgegebene Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
     "Basilisken-Truhe (Epischer-Basilisk-Trupp)": {
       "points": 125,
       "firstSeen": "2026-11-09"
-    },
-    "Geflochtene Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-20"
-    },
-    "Geflochtene Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Geflochtene Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Geflochtene Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Geflochtene Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Infernotruhe (Heldenhafte Monster Level 20)": {
-      "points": 0,
-      "firstSeen": "2026-11-18"
-    },
-    "Infernotruhe (Heldenhafte Monster Level 25)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Infernotruhe (Heldenhafte Monster Level 30)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Infernotruhe (Heldenhafte Monster Level 35)": {
-      "points": 0,
-      "firstSeen": "2026-11-12"
-    },
-    "Infernotruhe (Heldenhafte Monster Level 40)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Infernotruhe (Heldenhafte Monster Level 45)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Barbarentruhe (Heldenhafte Monster Level 19)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Heldenhafte Monster Level 24)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Barbarentruhe (Heldenhafte Monster Level 29)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Barbarentruhe (Heldenhafte Monster Level 34)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Barbarentruhe (Heldenhafte Monster Level 39)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Barbarentruhe (Heldenhafte Monster Level 44)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
     },
     "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": {
       "points": 25,
@@ -504,78 +844,6 @@
     "Olympus-Truhe (Event Prüfungen von Olympus)": {
       "points": 0,
       "firstSeen": "2026-12-22"
-    },
-    "Schildkröten-Truhe (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-17"
-    },
-    "Schildkröten-Truhe (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Schildkröten-Truhe (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Schildkröten-Truhe (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Schildkröten-Truhe (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Tartaros-Truhe (Gruft von Tartaros Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Tartaros-Truhe (Gruft von Tartaros Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Tartaros-Truhe (Gruft von Tartaros Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Tartaros-Truhe (Gruft von Tartaros Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Tartaros-Truhe (Gruft von Tartaros Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Zwergen-Werkstatt (Gruft Level 15)": {
-      "points": 15,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Zwergen-Werkstatt (Gruft Level 20)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Zwergen-Werkstatt (Gruft Level 25)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Priesters (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Priesters (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Priesters (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Priesters (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Priesters (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
     },
     "Epische Truhe des Wohlstands (Clan-Wohlstand)": {
       "points": 0,
@@ -589,192 +857,20 @@
       "points": 100,
       "firstSeen": "2026-11-09"
     },
-    "Seltene Drachentruhe (Seltene Gruft Level 15)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Seltene Drachentruhe (Seltene Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Seltene Drachentruhe (Seltene Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Seltene Drachentruhe (Seltene Gruft Level 30)": {
-      "points": 60,
-      "firstSeen": "2026-11-09"
-    },
     "Seltene Truhe des Wohlstands (Clan-Wohlstand)": {
       "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Elfen (Heldenhafte Monster Level 17)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Elfen (Heldenhafte Monster Level 22)": {
-      "points": 0,
-      "firstSeen": "2026-11-20"
-    },
-    "Truhe der Elfen (Heldenhafte Monster Level 27)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der Elfen (Heldenhafte Monster Level 32)": {
-      "points": 0,
-      "firstSeen": "2026-11-10"
-    },
-    "Truhe der Elfen (Heldenhafte Monster Level 37)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der Elfen (Heldenhafte Monster Level 42)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der Festung der Elfen (Festung Level 15)": {
-      "points": 20,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Festung der Elfen (Festung Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Festung der Elfen (Festung Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Festung der Elfen (Festung Level 30)": {
-      "points": 60,
       "firstSeen": "2026-11-09"
     },
     "Truhe der Feuer-Hydra (Epischer Inferno-Trupp)": {
       "points": 125,
       "firstSeen": "2026-11-12"
     },
-    "Truhe der Verfluchten (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Verfluchten (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Verfluchten (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Verfluchten (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Verfluchten (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
     "Aufsteigende Aschentruhe (Epischer Aschentrupp)": {
       "points": 50,
       "firstSeen": "2026-11-09"
     },
-    "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Untoten (Heldenhafte Monster Level 16)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Untoten (Heldenhafte Monster Level 21)": {
-      "points": 0,
-      "firstSeen": "2026-11-10"
-    },
-    "Truhe der Untoten (Heldenhafte Monster Level 26)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Untoten (Heldenhafte Monster Level 31)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Untoten (Heldenhafte Monster Level 36)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der Untoten (Heldenhafte Monster Level 41)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der alten Bastion (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-19"
-    },
-    "Truhe der alten Bastion (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der alten Bastion (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der alten Bastion (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der alten Bastion (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
     "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": {
       "points": 125,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 15-19)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Alte Truhe eines Kriegers (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-14"
-    },
-    "Alte Truhe eines Kriegers (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Alte Truhe eines Kriegers (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Alte Truhe eines Kriegers (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Alte Truhe eines Kriegers (Epische Gruft Level 35)": {
-      "points": 100,
       "firstSeen": "2026-11-09"
     },
     "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": {
@@ -784,82 +880,6 @@
     "Olympus-Elite-Truhe (Event Prüfungen von Olympus)": {
       "points": 0,
       "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 20-24 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 30-34 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 20–24)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 25–29)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 30–34)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Saphir-Truhe (Schatzkammer der Ahnen Level 40–44)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Runentruhe (Lvl. 20–24 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-12-14"
-    },
-    "Runentruhe (Lvl. 40–44 Überfallender Runen-Trupp)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Festung der Verfluchten (Festung Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Festung der Verfluchten (Festung Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Verfluchten (Heldenhafte Monster Level 18)": {
-      "points": 0,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe der Verfluchten (Heldenhafte Monster Level 23)": {
-      "points": 0,
-      "firstSeen": "2026-11-10"
-    },
-    "Truhe der Verfluchten (Heldenhafte Monster Level 28)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der Verfluchten (Heldenhafte Monster Level 33)": {
-      "points": 0,
-      "firstSeen": "2026-11-10"
-    },
-    "Truhe der Verfluchten (Heldenhafte Monster Level 38)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
-    },
-    "Truhe der Verfluchten (Heldenhafte Monster Level 43)": {
-      "points": 0,
-      "firstSeen": "2026-11-22"
     },
     "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": {
       "points": 0,
@@ -881,32 +901,12 @@
       "points": 25,
       "firstSeen": "2026-11-09"
     },
-    "Truhe des Hauses des Schreckens (Epische Gruft Level 15)": {
-      "points": 25,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": {
-      "points": 40,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": {
-      "points": 50,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": {
-      "points": 75,
-      "firstSeen": "2026-11-09"
-    },
-    "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": {
-      "points": 100,
-      "firstSeen": "2026-11-09"
-    },
     "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": {
       "points": 0,
       "firstSeen": "2026-11-10"
     },
-    "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
-      "points": 0,
+    "Turmbau": {
+      "points": 50,
       "firstSeen": "2026-11-09"
     }
   },
@@ -917,7 +917,10 @@
       "power": 471614685,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 25)": 1,
+        "Knochentruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 3,
+        "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 25)": 2,
         "Infernale Truhe (Gruft Level 25)": 2,
@@ -927,14 +930,11 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Olympus-Truhe (Event Prüfungen von Olympus)": 250,
         "Epische Truhe des Wohlstands (Clan-Wohlstand)": 3,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 4,
         "Seltene Truhe des Wohlstands (Clan-Wohlstand)": 4,
         "Truhe der Festung der Elfen (Festung Level 30)": 52,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 4,
-        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 4,
-        "Knochentruhe (Gruft Level 25)": 1,
-        "Sandtruhe (Gruft Level 25)": 1,
-        "Barbarentruhe (Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 4
+        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 4
       },
       "silver": 0,
       "joinDate": "2026-12-12",
@@ -943,11 +943,11 @@
       "customGoal": null,
       "hero_level": 274,
       "startPower": 471614685,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Rysiek121",
@@ -968,6 +968,7 @@
         "Truhe der Kobra (Gruft Level 25)": 2,
         "Vergessene Truhe (Gruft Level 25)": 4,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
+        "Harpyien-Truhe (Epische Gruft Level 35)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Skorpion-Truhe (Epische Gruft Level 35)": 3,
         "Trillium-Truhe (Epische Gruft Level 35)": 1,
@@ -980,16 +981,15 @@
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 31,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 1,
         "Truhe der Festung der Elfen (Festung Level 30)": 17,
+        "Truhe der Verfluchten (Epische Gruft Level 25)": 1,
         "Truhe der Verfluchten (Epische Gruft Level 35)": 3,
+        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 3,
         "Truhe der alten Bastion (Epische Gruft Level 35)": 1,
         "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 3,
-        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2,
-        "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 3,
-        "Harpyien-Truhe (Epische Gruft Level 35)": 1,
-        "Truhe der Verfluchten (Epische Gruft Level 25)": 1
+        "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2
       },
       "growth": 0,
       "silver": 0,
@@ -997,11 +997,11 @@
       "customGoal": null,
       "hero_level": 409,
       "startPower": 1339171310,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Riyash",
@@ -1031,11 +1031,11 @@
       "customGoal": null,
       "hero_level": 304,
       "startPower": 695106971,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Meztigrel",
@@ -1059,11 +1059,11 @@
       "customGoal": null,
       "hero_level": 305,
       "startPower": 690368221,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "WYSIWYG",
@@ -1073,6 +1073,7 @@
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 2,
+        "Steintruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 2,
@@ -1082,6 +1083,7 @@
         "Vergessene Truhe (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Skorpion-Truhe (Epische Gruft Level 25)": 2,
         "Minotaurus-Truhe (Epische Gruft Level 25)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3,
@@ -1090,9 +1092,7 @@
         "Truhe der Festung der Elfen (Festung Level 30)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
         "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1,
-        "Steintruhe (Gruft Level 25)": 1,
-        "Skorpion-Truhe (Epische Gruft Level 25)": 2
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1100,11 +1100,11 @@
       "customGoal": null,
       "hero_level": 253,
       "startPower": 431333155,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Explorer",
@@ -1140,11 +1140,11 @@
       "customGoal": null,
       "hero_level": 260,
       "startPower": 421628895,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Tanmisis",
@@ -1161,11 +1161,11 @@
       "customGoal": null,
       "hero_level": 361,
       "startPower": 1146646605,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "naked tiger",
@@ -1178,15 +1178,15 @@
         "Steintruhe (Gruft Level 25)": 3,
         "Knochentruhe (Gruft Level 25)": 3,
         "Schöne Truhe (Gruft Level 25)": 2,
+        "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Orks (Gruft Level 25)": 1,
+        "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 1,
+        "Vergessene Truhe (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Fenrirs Truhe (Epischer Fenrir-Trupp)": 4,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
-        "Truhe der Orks (Gruft Level 25)": 1,
-        "Vergessene Truhe (Gruft Level 25)": 1,
-        "Infernale Truhe (Gruft Level 25)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1,
         "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 1
       },
       "growth": 0,
@@ -1195,11 +1195,11 @@
       "customGoal": null,
       "hero_level": 368,
       "startPower": 997548055,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Riyash IV",
@@ -1234,11 +1234,11 @@
       "customGoal": null,
       "hero_level": 292,
       "startPower": 487245990,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Magellan",
@@ -1274,11 +1274,11 @@
       "customGoal": null,
       "hero_level": 271,
       "startPower": 456936945,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Cologne am Rhein",
@@ -1287,23 +1287,23 @@
       "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
+        "Steintruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 4,
         "Barbarentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 4,
         "Truhe der Maya (Gruft Level 25)": 1,
+        "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 3,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Truhe des Händlers (Söldner-Börse)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 4,
-        "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 1,
-        "Truhe der Kobra (Gruft Level 25)": 1,
-        "Steintruhe (Gruft Level 25)": 1,
         "Truhe des Priesters (Epische Gruft Level 25)": 1,
-        "Truhe der Verfluchten (Epische Gruft Level 25)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 4,
+        "Truhe der Verfluchten (Epische Gruft Level 25)": 1,
+        "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1311,11 +1311,11 @@
       "customGoal": null,
       "hero_level": 254,
       "startPower": 443794985,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Babsi 3",
@@ -1351,11 +1351,11 @@
       "customGoal": null,
       "hero_level": 276,
       "startPower": 419306280,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "DRACULA",
@@ -1382,11 +1382,11 @@
       "customGoal": null,
       "hero_level": 259,
       "startPower": 418610635,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Augustinus",
@@ -1426,11 +1426,11 @@
       "customGoal": null,
       "hero_level": 271,
       "startPower": 361526410,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Auzar",
@@ -1439,7 +1439,9 @@
       "tower": 0,
       "chests": {
         "Holztruhe (Bank)": 15,
+        "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
+        "Steintruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 20)": 29,
         "Schöne Truhe (Gruft Level 20)": 30,
         "Truhe der Maya (Gruft Level 25)": 1,
@@ -1449,9 +1451,7 @@
         "Harpyien-Truhe (Epische Gruft Level 30)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Steintruhe (Gruft Level 25)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
-        "Sandtruhe (Gruft Level 25)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1460,11 +1460,11 @@
       "customGoal": null,
       "hero_level": 244,
       "startPower": 320767185,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Riyash III",
@@ -1485,11 +1485,11 @@
       "customGoal": null,
       "hero_level": 227,
       "startPower": 313779072,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Biin",
@@ -1526,11 +1526,11 @@
       "customGoal": null,
       "hero_level": 236,
       "startPower": 313607141,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Maem",
@@ -1557,11 +1557,11 @@
       "customGoal": null,
       "hero_level": 247,
       "startPower": 301386129,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Dalas",
@@ -1587,11 +1587,11 @@
       "customGoal": null,
       "hero_level": 240,
       "startPower": 292339065,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "ICHNOS",
@@ -1600,16 +1600,16 @@
       "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
+        "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
+        "Infernale Truhe (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Truhe des Händlers (Söldner-Börse)": 1,
         "Holztruhe (Turnier Kampf um den Thron)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Sandtruhe (Gruft Level 20)": 1,
-        "Infernale Truhe (Gruft Level 15)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1617,11 +1617,11 @@
       "customGoal": null,
       "hero_level": 234,
       "startPower": 257282875,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Granidred",
@@ -1629,9 +1629,11 @@
       "power": 249733641,
       "tower": 0,
       "chests": {
+        "Eistruhe (Eis)": 1,
         "Sandtruhe (Gruft Level 20)": 3,
         "Feuertruhe (Gruft Level 20)": 1,
         "Steintruhe (Gruft Level 20)": 3,
+        "Steintruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 20)": 4,
         "Schneemann-Truhe (Schneemann)": 5,
         "Barbarentruhe (Gruft Level 20)": 2,
@@ -1641,16 +1643,14 @@
         "Vergessene Truhe (Gruft Level 20)": 4,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Fenrirs Truhe (Epischer Fenrir-Trupp)": 1,
+        "Barbarentruhe (Epische Gruft Level 20)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 3,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 5,
-        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 2,
-        "Barbarentruhe (Epische Gruft Level 20)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1,
-        "Eistruhe (Eis)": 1,
         "Truhe der Festung der Elfen (Festung Level 20)": 14,
-        "Steintruhe (Gruft Level 25)": 1
+        "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 2,
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1659,11 +1659,11 @@
       "customGoal": null,
       "hero_level": 226,
       "startPower": 249733641,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Gran Rex",
@@ -1684,11 +1684,11 @@
       "customGoal": null,
       "hero_level": 239,
       "startPower": 241613561,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Vudor SK6",
@@ -1706,11 +1706,11 @@
       "customGoal": null,
       "hero_level": 251,
       "startPower": 223023715,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Roula",
@@ -1734,11 +1734,11 @@
       "customGoal": null,
       "hero_level": 214,
       "startPower": 218629941,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Eldriel",
@@ -1746,13 +1746,13 @@
       "power": 196575086,
       "tower": 0,
       "chests": {
-        "Truhe der Maya (Gruft Level 20)": 1,
-        "Knochentruhe (Gruft Level 25)": 2,
-        "Steintruhe (Gruft Level 25)": 1,
-        "Feuertruhe (Gruft Level 25)": 3,
-        "Truhe der Maya (Gruft Level 25)": 1,
         "Sandtruhe (Gruft Level 25)": 2,
+        "Feuertruhe (Gruft Level 25)": 3,
+        "Steintruhe (Gruft Level 25)": 1,
+        "Knochentruhe (Gruft Level 25)": 2,
         "Schöne Truhe (Gruft Level 25)": 1,
+        "Truhe der Maya (Gruft Level 20)": 1,
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 1
       },
       "growth": 0,
@@ -1761,11 +1761,11 @@
       "customGoal": null,
       "hero_level": 228,
       "startPower": 196575086,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "King Slayer",
@@ -1797,11 +1797,11 @@
       "customGoal": null,
       "hero_level": 209,
       "startPower": 173469768,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "nomad",
@@ -1832,11 +1832,11 @@
       "customGoal": null,
       "hero_level": 152,
       "startPower": 148458975,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Maginad",
@@ -1860,11 +1860,11 @@
       "customGoal": null,
       "hero_level": 219,
       "startPower": 148296133,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Arik",
@@ -1881,8 +1881,8 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 333,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 1,
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 333
       },
       "growth": 0,
       "silver": 0,
@@ -1890,11 +1890,11 @@
       "customGoal": null,
       "hero_level": 150,
       "startPower": 142640741,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Frederico Freitas",
@@ -1904,10 +1904,10 @@
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 2,
-        "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
-        "Truhe der Festung der Elfen (Festung Level 20)": 1,
+        "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
-        "Barbarentruhe (Gruft Level 25)": 1
+        "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Festung der Elfen (Festung Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1915,11 +1915,11 @@
       "customGoal": null,
       "hero_level": 201,
       "startPower": 141037756,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Que",
@@ -1928,6 +1928,8 @@
       "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
+        "Feuertruhe (Gruft Level 25)": 1,
+        "Knochentruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 1,
@@ -1935,10 +1937,8 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
         "Harpyien-Truhe (Epische Gruft Level 20)": 2,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
-        "Knochentruhe (Gruft Level 25)": 1,
-        "Feuertruhe (Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 25)": 37
+        "Seltene Drachentruhe (Seltene Gruft Level 25)": 37,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1946,11 +1946,11 @@
       "customGoal": null,
       "hero_level": 210,
       "startPower": 128599005,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Burigas",
@@ -1970,11 +1970,11 @@
       "customGoal": null,
       "hero_level": 186,
       "startPower": 108941305,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "SaturdayNightFever",
@@ -2017,11 +2017,11 @@
       "customGoal": null,
       "hero_level": 166,
       "startPower": 108709843,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Orodrafin",
@@ -2042,11 +2042,11 @@
       "customGoal": null,
       "hero_level": 196,
       "startPower": 97985282,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Lily",
@@ -2060,11 +2060,11 @@
       "customGoal": null,
       "hero_level": 149,
       "startPower": 88936276,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Xaxa",
@@ -2105,11 +2105,11 @@
       "customGoal": null,
       "hero_level": 126,
       "startPower": 88197101,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "KX CP",
@@ -2117,14 +2117,14 @@
       "power": 86756145,
       "tower": 0,
       "chests": {
+        "Feuertruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 20)": 3,
+        "Truhe der Kobra (Gruft Level 20)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Truhe des Händlers (Söldner-Börse)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 4,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Truhe der Kobra (Gruft Level 20)": 1,
-        "Feuertruhe (Gruft Level 20)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2132,11 +2132,11 @@
       "customGoal": null,
       "hero_level": 141,
       "startPower": 86756145,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Aurora",
@@ -2157,11 +2157,11 @@
       "customGoal": null,
       "hero_level": 147,
       "startPower": 80867405,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Eyvening",
@@ -2194,11 +2194,11 @@
       "customGoal": null,
       "hero_level": 120,
       "startPower": 68810251,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Vudorr",
@@ -2206,7 +2206,9 @@
       "power": 48886748,
       "tower": 0,
       "chests": {
+        "Feuertruhe (Gruft Level 20)": 1,
         "Steintruhe (Gruft Level 20)": 2,
+        "Knochentruhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 20)": 2,
@@ -2216,9 +2218,7 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
         "Truhe der Festung der Elfen (Festung Level 15)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 4,
-        "Knochentruhe (Gruft Level 20)": 1,
-        "Feuertruhe (Gruft Level 20)": 1
+        "Truhe der Festung der Elfen (Festung Level 20)": 4
       },
       "growth": 0,
       "silver": 0,
@@ -2226,11 +2226,11 @@
       "customGoal": null,
       "hero_level": 113,
       "startPower": 48886748,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "LORD MOSQUITÉ",
@@ -2238,10 +2238,13 @@
       "power": 43334921,
       "tower": 0,
       "chests": {
+        "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 20)": 1,
+        "Knochentruhe (Gruft Level 15)": 2,
         "Knochentruhe (Gruft Level 20)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 20)": 1,
+        "Truhe der Maya (Gruft Level 15)": 1,
         "Truhe der Maya (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 15)": 1,
@@ -2249,9 +2252,6 @@
         "Kobalt-Truhe (Epische Gruft Level 25)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Knochentruhe (Gruft Level 15)": 2,
-        "Truhe der Maya (Gruft Level 15)": 1,
-        "Feuertruhe (Gruft Level 25)": 1,
         "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1
       },
       "growth": 0,
@@ -2260,11 +2260,11 @@
       "customGoal": null,
       "hero_level": 140,
       "startPower": 43334921,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Floyergus 2",
@@ -2279,10 +2279,10 @@
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 3,
         "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
         "Titanstahl-Truhe (Epische Gruft Level 20)": 1,
-        "Truhe der Festung der Elfen (Festung Level 20)": 2,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
+        "Truhe der Festung der Elfen (Festung Level 20)": 2
       },
       "growth": 0,
       "silver": 0,
@@ -2290,11 +2290,11 @@
       "customGoal": null,
       "hero_level": 122,
       "startPower": 33584271,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Keratius",
@@ -2314,11 +2314,11 @@
       "customGoal": null,
       "hero_level": 131,
       "startPower": 33296766,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Despina",
@@ -2326,9 +2326,13 @@
       "power": 32148810,
       "tower": 0,
       "chests": {
+        "Holztruhe (Bank)": 6,
+        "Bronzetruhe (Bank)": 6,
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 20)": 7,
+        "Feuertruhe (Gruft Level 15)": 1,
         "Feuertruhe (Gruft Level 20)": 6,
+        "Steintruhe (Gruft Level 15)": 1,
         "Steintruhe (Gruft Level 20)": 8,
         "Knochentruhe (Gruft Level 20)": 10,
         "Schneemann-Truhe (Schneemann)": 6,
@@ -2342,19 +2346,15 @@
         "Vergessene Truhe (Gruft Level 20)": 13,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 8,
+        "Truhe des Priesters (Epische Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 3,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 11,
-        "Truhe der Untoten (Heldenhafte Monster Level 16)": 1,
-        "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1,
-        "Holztruhe (Bank)": 6,
-        "Bronzetruhe (Bank)": 6,
-        "Feuertruhe (Gruft Level 15)": 1,
-        "Steintruhe (Gruft Level 15)": 1,
-        "Minotaurus-Truhe (Epische Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 1,
-        "Truhe des Priesters (Epische Gruft Level 25)": 1
+        "Truhe der Untoten (Heldenhafte Monster Level 16)": 1,
+        "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2362,11 +2362,11 @@
       "customGoal": null,
       "hero_level": 71,
       "startPower": 32148810,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Ariswyn",
@@ -2388,11 +2388,11 @@
       "customGoal": null,
       "hero_level": 51,
       "startPower": 9636273,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Ironwind",
@@ -2400,9 +2400,9 @@
       "power": 6494809,
       "tower": 0,
       "chests": {
+        "Truhe der Orks (Gruft Level 15)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 4,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Truhe der Orks (Gruft Level 15)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2410,11 +2410,11 @@
       "customGoal": null,
       "hero_level": 61,
       "startPower": 6494809,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Ria",
@@ -2434,11 +2434,11 @@
       "customGoal": null,
       "hero_level": 55,
       "startPower": 6300894,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Bayernbua",
@@ -2481,11 +2481,11 @@
       "customGoal": null,
       "hero_level": 123,
       "startPower": 143571161,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "ANZ",
@@ -2508,11 +2508,11 @@
       "customGoal": null,
       "hero_level": 157,
       "startPower": 91896373,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "travelling wilburys",
@@ -2524,6 +2524,7 @@
         "Sandtruhe (Gruft Level 15)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 20)": 1,
+        "Feuertruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 15)": 1,
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 15)": 1,
@@ -2534,8 +2535,7 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Feuertruhe (Gruft Level 25)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2544,11 +2544,11 @@
       "customGoal": null,
       "hero_level": 117,
       "startPower": 79598145,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "cp banner",
@@ -2566,11 +2566,11 @@
       "customGoal": null,
       "hero_level": 52,
       "startPower": 13214850,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Arashigore",
@@ -2585,13 +2585,13 @@
         "Barbarentruhe (Gruft Level 15)": 3,
         "Schöne Truhe (Gruft Level 15)": 1,
         "Truhe der Maya (Gruft Level 15)": 2,
+        "Truhe der Kobra (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 15)": 2,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 14,
         "Barbarentruhe (Epische Gruft Level 15)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 3,
-        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Truhe der Kobra (Gruft Level 15)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 15)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2599,11 +2599,11 @@
       "customGoal": null,
       "hero_level": 67,
       "startPower": 9305672,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "ARAGORN",
@@ -2634,11 +2634,11 @@
       "customGoal": null,
       "hero_level": 218,
       "startPower": 260573371,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Xetlac",
@@ -2658,10 +2658,16 @@
         "Truhe der Kobra (Gruft Level 25)": 5,
         "Vergessene Truhe (Gruft Level 25)": 6,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
+        "Harpyien-Truhe (Epische Gruft Level 35)": 1,
+        "Trillium-Truhe (Epische Gruft Level 35)": 1,
         "Briareus-Truhe (Epischer-Briareus-Trupp)": 1,
+        "Skarabäus-Truhe (Epische Gruft Level 35)": 1,
+        "Titanstahl-Truhe (Epische Gruft Level 35)": 1,
+        "Geflochtene Truhe (Epische Gruft Level 35)": 1,
         "Barbarentruhe (Heldenhafte Monster Level 24)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 5,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 45)": 3,
         "Truhe der Festung der Elfen (Festung Level 30)": 6,
         "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 1,
@@ -2670,13 +2676,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 3,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 6,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 300,
-        "Trillium-Truhe (Epische Gruft Level 35)": 1,
-        "Harpyien-Truhe (Epische Gruft Level 35)": 1,
-        "Skarabäus-Truhe (Epische Gruft Level 35)": 1,
-        "Geflochtene Truhe (Epische Gruft Level 35)": 1,
-        "Titanstahl-Truhe (Epische Gruft Level 35)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 5
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 300
       },
       "silver": 0,
       "joinDate": "2026-12-17",
@@ -2685,11 +2685,11 @@
       "customGoal": null,
       "hero_level": 377,
       "startPower": 1018469745,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Bär",
@@ -2699,6 +2699,7 @@
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
+        "Steintruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 1,
         "Barbarentruhe (Gruft Level 20)": 3,
         "Schöne Truhe (Gruft Level 15)": 1,
@@ -2720,8 +2721,7 @@
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 14,
         "Truhe der Festung der Elfen (Festung Level 20)": 1,
         "Truhe der Festung der Elfen (Festung Level 25)": 1,
-        "Truhe der Festung der Elfen (Festung Level 30)": 1,
-        "Steintruhe (Gruft Level 25)": 1
+        "Truhe der Festung der Elfen (Festung Level 30)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2729,11 +2729,11 @@
       "customGoal": null,
       "hero_level": 241,
       "startPower": 388646351,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Akinohn",
@@ -2741,6 +2741,7 @@
       "power": 797882907,
       "tower": 0,
       "chests": {
+        "Truhe der Maya (Gruft Level 25)": 1,
         "Fenrirs Truhe (Epischer Fenrir-Trupp)": 9,
         "Truhe des Händlers (Söldner-Börse)": 2,
         "Briareus-Truhe (Epischer-Briareus-Trupp)": 1,
@@ -2755,8 +2756,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 2,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 3,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 3,
-        "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1,
-        "Truhe der Maya (Gruft Level 25)": 1
+        "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2764,11 +2764,11 @@
       "customGoal": null,
       "hero_level": 328,
       "startPower": 797882907,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "K A Ğ A N",
@@ -2777,14 +2777,14 @@
       "tower": 0,
       "chests": {
         "Schöne Truhe (Gruft Level 15)": 2,
+        "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
         "Infernale Truhe (Gruft Level 15)": 1,
         "Vergessene Truhe (Gruft Level 15)": 2,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 15)": 8,
-        "Schöne Truhe (Gruft Level 20)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 15)": 8
       },
       "growth": 0,
       "silver": 0,
@@ -2792,11 +2792,11 @@
       "customGoal": null,
       "hero_level": 48,
       "startPower": 5125553,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "TruerayTheOG",
@@ -2826,11 +2826,11 @@
       "customGoal": null,
       "hero_level": 252,
       "startPower": 206419405,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50,
-      "bonusPoints": 500
+      "bankedTowerPoints": 50
     },
     {
       "name": "Crazy Wolf u Babsi",
@@ -2870,11 +2870,11 @@
       "customGoal": null,
       "hero_level": 383,
       "startPower": 1168329095,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     },
     {
       "name": "Babsi",
@@ -2911,11 +2911,11 @@
       "customGoal": null,
       "hero_level": 377,
       "startPower": 1279469215,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0,
-      "bonusPoints": 500
+      "bankedTowerPoints": 0
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -2933,5 +2933,5 @@
     "text": "Euch allen eine besinnliche Vorweihnachtszeit & frohe Weihnachten!",
     "target": "2026-12-24T18:00"
   },
-  "lastUpdated": "2026-12-25T21:55:32.630Z"
+  "lastUpdated": "2026-12-26T15:15:26.936Z"
 }
