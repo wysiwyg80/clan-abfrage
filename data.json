@@ -1252,8 +1252,16 @@
     {
       "name": "Magellan",
       "rank": "Veteran",
+      "hero_level": 271,
       "power": 456936945,
-      "tower": 0,
+      "startPower": 456936945,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 4,
         "Feuertruhe (Gruft Level 25)": 3,
@@ -1277,17 +1285,10 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
         "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 271,
-      "startPower": 456936945,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Cologne am Rhein",
@@ -3012,10 +3013,10 @@
       "customGoal": null,
       "hero_level": 228,
       "startPower": 387086411,
-      "individualGoal": null,
-      "penaltyPercent": null,
+      "bonusPoints": 500,
       "goalCyclesLeft": 0,
-      "bonusPoints": 500
+      "individualGoal": null,
+      "penaltyPercent": null
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -3033,5 +3034,5 @@
     "text": "wünscht euch einen guten Rutsch und ein erfolgreiches neues Jahr!",
     "target": "2027-01-01T00:00"
   },
-  "lastUpdated": "2026-12-27T18:40:43.361Z"
+  "lastUpdated": "2026-12-27T19:43:21.036Z"
 }
