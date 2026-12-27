@@ -1165,7 +1165,7 @@
       "name": "Tanmisis",
       "rank": "Veteran",
       "power": 1146646605,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Knochentruhe (Gruft Level 25)": 2,
@@ -2798,7 +2798,7 @@
       "name": "Bär",
       "rank": "Veteran",
       "power": 388646351,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
@@ -2955,7 +2955,7 @@
       "name": "Crazy Wolf u Babsi",
       "rank": "Veteran",
       "power": 1168329095,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Gladiatorentruhe (Arena)": 1,
