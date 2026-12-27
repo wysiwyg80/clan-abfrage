@@ -1415,7 +1415,7 @@
       "name": "Augustinus",
       "rank": "Vorgesetzter",
       "power": 361526410,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 6,
         "Feuertruhe (Gruft Level 25)": 9,
@@ -1977,7 +1977,7 @@
       "name": "Que",
       "rank": "Veteran",
       "power": 128599005,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 1,
@@ -2844,7 +2844,7 @@
       "name": "Akinohn",
       "rank": "Vorgesetzter",
       "power": 797882907,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Truhe der Maya (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
