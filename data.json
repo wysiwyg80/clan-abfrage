@@ -915,7 +915,7 @@
       "name": "Miss Dire",
       "rank": "Anführer",
       "power": 471614685,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 2,
@@ -1077,7 +1077,7 @@
       "name": "WYSIWYG",
       "rank": "Vorgesetzter",
       "power": 431333155,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
@@ -1384,7 +1384,7 @@
       "name": "DRACULA",
       "rank": "Veteran",
       "power": 418610635,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Steintruhe (Gruft Level 25)": 27,
@@ -1592,7 +1592,7 @@
       "name": "Dalas",
       "rank": "Veteran",
       "power": 292339065,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Steintruhe (Gruft Level 25)": 2,
         "Schneemann-Truhe (Schneemann)": 1,
