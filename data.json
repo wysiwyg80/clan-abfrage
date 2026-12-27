@@ -1303,7 +1303,7 @@
       "name": "Cologne am Rhein",
       "rank": "Soldat",
       "power": 443794985,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 3,
         "Steintruhe (Gruft Level 25)": 2,
@@ -1652,7 +1652,7 @@
       "name": "Granidred",
       "rank": "Veteran",
       "power": 249733641,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Sandtruhe (Gruft Level 20)": 3,
@@ -1729,7 +1729,7 @@
       "name": "Vudor SK6",
       "rank": "Veteran",
       "power": 223023715,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 2,
         "Schneemann-Truhe (Schneemann)": 2,
