@@ -1517,16 +1517,8 @@
     {
       "name": "Biin",
       "rank": "Veteran",
-      "hero_level": 236,
       "power": 313607141,
-      "startPower": 313607141,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 3,
@@ -1552,10 +1544,18 @@
         "Truhe der Verfluchten (Heldenhafte Monster Level 18)": 1,
         "Truhe der Verfluchten (Heldenhafte Monster Level 23)": 1
       },
-      "bankedTowerPoints": 50,
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 236,
+      "startPower": 313607141,
       "bonusPoints": 500,
       "bonusReason": "",
-      "growth": 0
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 50
     },
     {
       "name": "Maem",
@@ -2130,16 +2130,8 @@
     {
       "name": "Xaxa",
       "rank": "Offizier",
-      "hero_level": 126,
       "power": 88197101,
-      "startPower": 88197101,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 15)": 6,
         "Sandtruhe (Gruft Level 20)": 2,
@@ -2171,10 +2163,18 @@
         "Truhe der Festung der Elfen (Festung Level 20)": 6,
         "Truhe der Festung der Verfluchten (Festung Level 20)": 5
       },
-      "bankedTowerPoints": 50,
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 126,
+      "startPower": 88197101,
       "bonusPoints": 500,
       "bonusReason": "",
-      "growth": 0
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 50
     },
     {
       "name": "KX CP",
@@ -2308,8 +2308,16 @@
     {
       "name": "LORD MOSQUITÉ",
       "rank": "Veteran",
+      "hero_level": 140,
       "power": 43334921,
-      "tower": 0,
+      "startPower": 43334921,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 20)": 1,
@@ -2333,17 +2341,10 @@
         "Truhe der Verfluchten (Epische Gruft Level 25)": 1,
         "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 140,
-      "startPower": 43334921,
+      "bankedTowerPoints": 0,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Floyergus 2",
@@ -2405,16 +2406,8 @@
     {
       "name": "Despina",
       "rank": "Veteran",
-      "hero_level": 71,
       "power": 32148810,
-      "startPower": 32148810,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-13",
       "chests": {
         "Holztruhe (Bank)": 6,
         "Bronzetruhe (Bank)": 6,
@@ -2451,10 +2444,18 @@
         "Truhe der Untoten (Heldenhafte Monster Level 16)": 1,
         "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1
       },
-      "bankedTowerPoints": 50,
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-13",
+      "customGoal": null,
+      "hero_level": 71,
+      "startPower": 32148810,
       "bonusPoints": 500,
       "bonusReason": "",
-      "growth": 0
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 50
     },
     {
       "name": "Ariswyn",
@@ -2677,8 +2678,16 @@
     {
       "name": "Arashigore",
       "rank": "Soldat",
+      "hero_level": 67,
       "power": 9305672,
-      "tower": 0,
+      "startPower": 9305672,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 1,
@@ -2697,31 +2706,16 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 3,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 67,
-      "startPower": 9305672,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "ARAGORN",
       "rank": "Veteran",
-      "hero_level": 218,
       "power": 260573371,
-      "startPower": 260573371,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-15",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 2,
         "Feuertruhe (Gruft Level 25)": 2,
@@ -2741,10 +2735,18 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 5
       },
-      "bankedTowerPoints": 0,
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-15",
+      "customGoal": null,
+      "hero_level": 218,
+      "startPower": 260573371,
       "bonusPoints": 500,
       "bonusReason": "",
-      "growth": 0
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     },
     {
       "name": "Xetlac",
@@ -3098,5 +3100,5 @@
     "text": "wünscht euch einen guten Rutsch und ein erfolgreiches neues Jahr!",
     "target": "2027-01-01T00:00"
   },
-  "lastUpdated": "2026-12-27T20:36:49.876Z"
+  "lastUpdated": "2026-12-27T21:02:38.147Z"
 }
