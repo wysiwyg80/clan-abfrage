@@ -1122,7 +1122,7 @@
       "name": "Explorer",
       "rank": "Offizier",
       "power": 421628895,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 4,
         "Feuertruhe (Gruft Level 25)": 7,
@@ -1560,7 +1560,7 @@
       "name": "Maem",
       "rank": "Veteran",
       "power": 301386129,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Schneemann-Truhe (Schneemann)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
