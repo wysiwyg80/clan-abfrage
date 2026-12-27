@@ -3002,16 +3002,20 @@
     {
       "name": "kikito",
       "rank": "Vorgesetzter",
-      "chests": {},
-      "tower": 0,
-      "silver": 0,
       "power": 387086411,
-      "startPower": 387086411,
-      "hero_level": 228,
+      "tower": 0,
+      "chests": {},
+      "silver": 0,
+      "joinDate": "2026-12-27",
       "prevPower": 0,
       "activeDays": 28,
       "customGoal": null,
-      "joinDate": "2026-12-27"
+      "hero_level": 228,
+      "startPower": 387086411,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "goalCyclesLeft": 0,
+      "bonusPoints": 500
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -3029,5 +3033,5 @@
     "text": "wünscht euch einen guten Rutsch und ein erfolgreiches neues Jahr!",
     "target": "2027-01-01T00:00"
   },
-  "lastUpdated": "2026-12-27T11:47:01.072Z"
+  "lastUpdated": "2026-12-27T18:40:43.361Z"
 }
