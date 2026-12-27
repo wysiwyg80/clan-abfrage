@@ -1342,7 +1342,7 @@
       "name": "Babsi 3",
       "rank": "Veteran",
       "power": 419306280,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 2,
         "Feuertruhe (Gruft Level 25)": 3,
@@ -1813,7 +1813,7 @@
       "name": "King Slayer",
       "rank": "Veteran",
       "power": 173469768,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 4,
         "Steintruhe (Gruft Level 25)": 2,
@@ -2037,7 +2037,7 @@
       "name": "SaturdayNightFever",
       "rank": "Vorgesetzter",
       "power": 108709843,
-      "tower": 0,
+      "tower": 1,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 1,
