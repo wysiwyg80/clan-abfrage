@@ -3062,16 +3062,8 @@
     {
       "name": "kikito",
       "rank": "Vorgesetzter",
-      "hero_level": 228,
       "power": 387086411,
-      "startPower": 387086411,
       "tower": 1,
-      "silver": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "customGoal": null,
-      "goalCyclesLeft": 0,
-      "joinDate": "2026-12-27",
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
@@ -3080,10 +3072,18 @@
         "Skorpion-Truhe (Epische Gruft Level 35)": 1,
         "Truhe der alten Bastion (Epische Gruft Level 15)": 1
       },
-      "bankedTowerPoints": 0,
+      "growth": 0,
+      "silver": 0,
+      "joinDate": "2026-12-27",
+      "customGoal": null,
+      "hero_level": 228,
+      "startPower": 387086411,
       "bonusPoints": 500,
       "bonusReason": "",
-      "growth": 0
+      "goalCyclesLeft": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "bankedTowerPoints": 0
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -3101,5 +3101,5 @@
     "text": "wünscht euch einen guten Rutsch und ein erfolgreiches neues Jahr!",
     "target": "2027-01-01T00:00"
   },
-  "lastUpdated": "2026-12-27T21:33:47.758Z"
+  "lastUpdated": "2026-12-27T21:47:46.910Z"
 }
