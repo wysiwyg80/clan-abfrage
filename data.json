@@ -1790,7 +1790,8 @@
         "Knochentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 20)": 2,
         "Infernale Truhe (Gruft Level 20)": 4,
-        "Holztruhe (Turnier Kampf um den Thron)": 1
+        "Holztruhe (Turnier Kampf um den Thron)": 1,
+        "Sandtruhe (Gruft Level 25)": 1
       },
       "growth": 0,
       "silver": 0,
