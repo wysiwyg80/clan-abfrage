@@ -1044,8 +1044,16 @@
     {
       "name": "Meztigrel",
       "rank": "Vorgesetzter",
+      "hero_level": 305,
       "power": 690368221,
-      "tower": 0,
+      "startPower": 690368221,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 4,
@@ -1061,17 +1069,10 @@
         "Truhe der Festung der Elfen (Festung Level 25)": 1,
         "Truhe der epischen Monster (Epischer Trupp der Untoten)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 305,
-      "startPower": 690368221,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "WYSIWYG",
@@ -1187,8 +1188,16 @@
     {
       "name": "naked tiger",
       "rank": "Veteran",
+      "hero_level": 368,
       "power": 997548055,
-      "tower": 0,
+      "startPower": 997548055,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 1,
@@ -1207,17 +1216,10 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 2,
         "Runentruhe (Lvl. 45 Überfallender Runen-Trupp)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 368,
-      "startPower": 997548055,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Riyash IV",
@@ -1622,8 +1624,16 @@
     {
       "name": "ICHNOS",
       "rank": "Veteran",
+      "hero_level": 234,
       "power": 257282875,
-      "tower": 0,
+      "startPower": 257282875,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 20)": 1,
@@ -1637,23 +1647,24 @@
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 234,
-      "startPower": 257282875,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Granidred",
       "rank": "Veteran",
+      "hero_level": 226,
       "power": 249733641,
+      "startPower": 249733641,
       "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Eistruhe (Eis)": 1,
         "Sandtruhe (Gruft Level 20)": 3,
@@ -1686,18 +1697,10 @@
         "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1,
         "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 226,
-      "startPower": 249733641,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Gran Rex",
@@ -1758,8 +1761,16 @@
     {
       "name": "Roula",
       "rank": "Veteran",
+      "hero_level": 214,
       "power": 218629941,
-      "tower": 0,
+      "startPower": 218629941,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 2,
@@ -1771,17 +1782,10 @@
         "Infernale Truhe (Gruft Level 20)": 3,
         "Holztruhe (Turnier Kampf um den Thron)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 214,
-      "startPower": 218629941,
+      "bankedTowerPoints": 0,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Eldriel",
@@ -1850,8 +1854,16 @@
     {
       "name": "nomad",
       "rank": "Veteran",
+      "hero_level": 152,
       "power": 148458975,
-      "tower": 0,
+      "startPower": 148458975,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 15)": 1,
         "Sandtruhe (Gruft Level 20)": 1,
@@ -1871,18 +1883,10 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 2
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 152,
-      "startPower": 148458975,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Maginad",
@@ -1915,8 +1919,16 @@
     {
       "name": "Arik",
       "rank": "Veteran",
+      "hero_level": 150,
       "power": 142640741,
-      "tower": 0,
+      "startPower": 142640741,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 2,
         "Steintruhe (Gruft Level 20)": 1,
@@ -1933,23 +1945,24 @@
         "Truhe der Verfluchten (Heldenhafte Monster Level 18)": 1,
         "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 333
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 150,
-      "startPower": 142640741,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Frederico Freitas",
       "rank": "Veteran",
+      "hero_level": 201,
       "power": 141037756,
-      "tower": 0,
+      "startPower": 141037756,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 2,
@@ -1962,17 +1975,10 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3,
         "Truhe der Festung der Elfen (Festung Level 20)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 201,
-      "startPower": 141037756,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Que",
@@ -2012,8 +2018,16 @@
     {
       "name": "Burigas",
       "rank": "Veteran",
+      "hero_level": 186,
       "power": 108941305,
-      "tower": 0,
+      "startPower": 108941305,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 3,
@@ -2022,17 +2036,10 @@
         "Truhe der Kobra (Gruft Level 25)": 1,
         "Vergessene Truhe (Gruft Level 25)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 186,
-      "startPower": 108941305,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "SaturdayNightFever",
@@ -2179,8 +2186,16 @@
     {
       "name": "KX CP",
       "rank": "Veteran",
+      "hero_level": 141,
       "power": 86756145,
-      "tower": 0,
+      "startPower": 86756145,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Feuertruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 20)": 3,
@@ -2191,17 +2206,10 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 141,
-      "startPower": 86756145,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Aurora",
@@ -2274,8 +2282,16 @@
     {
       "name": "Vudorr",
       "rank": "Veteran",
+      "hero_level": 113,
       "power": 48886748,
-      "tower": 0,
+      "startPower": 48886748,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Feuertruhe (Gruft Level 20)": 3,
         "Steintruhe (Gruft Level 20)": 2,
@@ -2293,17 +2309,10 @@
         "Truhe der Festung der Elfen (Festung Level 15)": 1,
         "Truhe der Festung der Elfen (Festung Level 20)": 4
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 113,
-      "startPower": 48886748,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "LORD MOSQUITÉ",
@@ -2589,8 +2598,16 @@
     {
       "name": "ANZ",
       "rank": "Soldat",
+      "hero_level": 157,
       "power": 91896373,
-      "tower": 0,
+      "startPower": 91896373,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
@@ -2600,24 +2617,24 @@
         "Vergessene Truhe (Gruft Level 25)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 157,
-      "startPower": 91896373,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "travelling wilburys",
       "rank": "Soldat",
+      "hero_level": 117,
       "power": 79598145,
-      "tower": 0,
+      "startPower": 79598145,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-13",
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 1,
@@ -2639,18 +2656,10 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 117,
-      "startPower": 79598145,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "cp banner",
@@ -2751,8 +2760,16 @@
     {
       "name": "Xetlac",
       "rank": "Offizier",
+      "hero_level": 377,
       "power": 1018469745,
-      "tower": 0,
+      "startPower": 1018469745,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-17",
       "chests": {
         "Sandtruhe (Gruft Level 25)": 7,
         "Feuertruhe (Gruft Level 25)": 5,
@@ -2786,18 +2803,10 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2,
         "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 300
       },
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 377,
-      "startPower": 1018469745,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Bär",
@@ -2895,8 +2904,16 @@
     {
       "name": "K A Ğ A N",
       "rank": "Soldat",
+      "hero_level": 48,
       "power": 5125553,
-      "tower": 0,
+      "startPower": 5125553,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-17",
       "chests": {
         "Schneemann-Truhe (Schneemann)": 2,
         "Schöne Truhe (Gruft Level 15)": 3,
@@ -2910,23 +2927,24 @@
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 8
       },
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "customGoal": null,
-      "hero_level": 48,
-      "startPower": 5125553,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "TruerayTheOG",
       "rank": "Veteran",
+      "hero_level": 252,
       "power": 206419405,
-      "tower": 0,
+      "startPower": 206419405,
+      "tower": 1,
+      "silver": 0,
+      "individualGoal": null,
+      "penaltyPercent": null,
+      "customGoal": null,
+      "goalCyclesLeft": 0,
+      "joinDate": "2026-12-17",
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 1,
@@ -2943,18 +2961,10 @@
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 345
       },
-      "silver": 0,
-      "joinDate": "2026-12-17",
-      "prevPower": 0,
-      "activeDays": 28,
-      "customGoal": null,
-      "hero_level": 252,
-      "startPower": 206419405,
+      "bankedTowerPoints": 50,
       "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bonusReason": "",
+      "growth": 0
     },
     {
       "name": "Crazy Wolf u Babsi",
@@ -3101,5 +3111,5 @@
     "text": "wünscht euch einen guten Rutsch und ein erfolgreiches neues Jahr!",
     "target": "2027-01-01T00:00"
   },
-  "lastUpdated": "2026-12-28T14:43:19.262Z"
+  "lastUpdated": "2026-12-28T14:53:22.470Z"
 }
