@@ -3230,6 +3230,20 @@
       "individualGoal": null,
       "penaltyPercent": null,
       "bankedTowerPoints": 0
+    },
+    {
+      "name": "Stauffenberg",
+      "rank": "Soldat",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 46340886,
+      "startPower": 46340886,
+      "hero_level": 149,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-29"
     }
   ],
   "evalStartDate": "2026-12-13",
