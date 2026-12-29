@@ -3200,6 +3200,20 @@
       "individualGoal": null,
       "penaltyPercent": null,
       "bankedTowerPoints": 50
+    },
+    {
+      "name": "Abu Obaida",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 450038921,
+      "startPower": 450038921,
+      "hero_level": 284,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-29"
     }
   ],
   "evalStartDate": "2026-12-13",
