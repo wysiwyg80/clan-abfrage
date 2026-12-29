@@ -915,7 +915,7 @@
       "name": "Miss Dire",
       "rank": "Anführer",
       "power": 471614685,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 3,
@@ -950,13 +950,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Rysiek121",
       "rank": "Vorgesetzter",
       "power": 1339171310,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 10,
         "Feuertruhe (Gruft Level 25)": 11,
@@ -1010,7 +1010,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Riyash",
@@ -1050,7 +1050,7 @@
       "name": "Meztigrel",
       "rank": "Vorgesetzter",
       "power": 690368221,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
@@ -1080,13 +1080,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "WYSIWYG",
       "rank": "Vorgesetzter",
       "power": 431333155,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
@@ -1126,13 +1126,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Explorer",
       "rank": "Offizier",
       "power": 421628895,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 7,
@@ -1173,13 +1173,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Tanmisis",
       "rank": "Veteran",
       "power": 1146646605,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Knochentruhe (Gruft Level 25)": 2,
         "Vergessene Truhe (Gruft Level 25)": 1,
@@ -1196,13 +1196,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     },
     {
       "name": "naked tiger",
       "rank": "Veteran",
       "power": 997548055,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 1,
@@ -1236,7 +1236,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Riyash IV",
@@ -1281,7 +1281,7 @@
       "name": "Magellan",
       "rank": "Veteran",
       "power": 456936945,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 4,
@@ -1319,13 +1319,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Cologne am Rhein",
       "rank": "Soldat",
       "power": 443794985,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 3,
         "Steintruhe (Gruft Level 25)": 2,
@@ -1360,13 +1360,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Babsi 3",
       "rank": "Veteran",
       "power": 419306280,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 5,
@@ -1402,13 +1402,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "DRACULA",
       "rank": "Veteran",
       "power": 418610635,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Steintruhe (Gruft Level 25)": 27,
@@ -1435,13 +1435,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Augustinus",
       "rank": "Vorgesetzter",
       "power": 361526410,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 10,
         "Feuertruhe (Gruft Level 25)": 16,
@@ -1483,13 +1483,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Auzar",
       "rank": "Veteran",
       "power": 320767185,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Holztruhe (Bank)": 15,
         "Sandtruhe (Gruft Level 25)": 1,
@@ -1519,7 +1519,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Riyash III",
@@ -1550,7 +1550,7 @@
       "name": "Biin",
       "rank": "Veteran",
       "power": 313607141,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 3,
@@ -1588,13 +1588,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Maem",
       "rank": "Veteran",
       "power": 301386129,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Schneemann-Truhe (Schneemann)": 1,
         "Barbarentruhe (Gruft Level 25)": 1,
@@ -1622,13 +1622,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "ICHNOS",
       "rank": "Veteran",
       "power": 257282875,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 20)": 1,
@@ -1654,13 +1654,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Granidred",
       "rank": "Veteran",
       "power": 249733641,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Sandtruhe (Gruft Level 20)": 3,
@@ -1705,7 +1705,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Gran Rex",
@@ -1742,7 +1742,7 @@
       "name": "Vudor SK6",
       "rank": "Veteran",
       "power": 223023715,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 2,
         "Steintruhe (Gruft Level 20)": 1,
@@ -1765,13 +1765,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Roula",
       "rank": "Veteran",
       "power": 218629941,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Sandtruhe (Gruft Level 25)": 1,
@@ -1798,7 +1798,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     },
     {
       "name": "Eldriel",
@@ -1831,7 +1831,7 @@
       "name": "King Slayer",
       "rank": "Veteran",
       "power": 173469768,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 4,
         "Steintruhe (Gruft Level 25)": 2,
@@ -1862,13 +1862,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "nomad",
       "rank": "Veteran",
       "power": 148458975,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 15)": 2,
         "Sandtruhe (Gruft Level 20)": 1,
@@ -1900,13 +1900,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Maginad",
       "rank": "Veteran",
       "power": 148296133,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 1,
@@ -1931,13 +1931,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Arik",
       "rank": "Veteran",
       "power": 142640741,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 2,
         "Steintruhe (Gruft Level 20)": 1,
@@ -1970,13 +1970,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Frederico Freitas",
       "rank": "Veteran",
       "power": 141037756,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 1,
         "Feuertruhe (Gruft Level 25)": 2,
@@ -2001,13 +2001,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Que",
       "rank": "Veteran",
       "power": 128599005,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 1,
@@ -2040,13 +2040,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Burigas",
       "rank": "Veteran",
       "power": 108941305,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Knochentruhe (Gruft Level 25)": 3,
@@ -2075,13 +2075,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "SaturdayNightFever",
       "rank": "Vorgesetzter",
       "power": 108709843,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 2,
@@ -2133,13 +2133,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Orodrafin",
       "rank": "Veteran",
       "power": 97985282,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 1,
         "Steintruhe (Gruft Level 25)": 2,
@@ -2164,7 +2164,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Lily",
@@ -2188,7 +2188,7 @@
       "name": "Xaxa",
       "rank": "Offizier",
       "power": 88197101,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 15)": 6,
         "Sandtruhe (Gruft Level 20)": 3,
@@ -2235,13 +2235,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "KX CP",
       "rank": "Veteran",
       "power": 86756145,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 20)": 1,
         "Barbarentruhe (Gruft Level 20)": 3,
@@ -2265,7 +2265,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Aurora",
@@ -2296,7 +2296,7 @@
       "name": "Eyvening",
       "rank": "Veteran",
       "power": 68810251,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 4,
@@ -2335,13 +2335,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Vudorr",
       "rank": "Veteran",
       "power": 48886748,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 20)": 1,
         "Feuertruhe (Gruft Level 20)": 3,
@@ -2373,13 +2373,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "LORD MOSQUITÉ",
       "rank": "Veteran",
       "power": 43334921,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 20)": 1,
@@ -2418,7 +2418,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     },
     {
       "name": "Floyergus 2",
@@ -2482,7 +2482,7 @@
       "name": "Despina",
       "rank": "Veteran",
       "power": 32148810,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Holztruhe (Bank)": 6,
         "Bronzetruhe (Bank)": 6,
@@ -2537,13 +2537,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Ariswyn",
       "rank": "Veteran",
       "power": 9636273,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 15)": 3,
         "Steintruhe (Gruft Level 15)": 1,
@@ -2573,7 +2573,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Ironwind",
@@ -2680,7 +2680,7 @@
       "name": "ANZ",
       "rank": "Soldat",
       "power": 91896373,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 25)": 2,
@@ -2703,13 +2703,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "travelling wilburys",
       "rank": "Soldat",
       "power": 79598145,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 2,
@@ -2742,7 +2742,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "cp banner",
@@ -2774,7 +2774,7 @@
       "name": "Arashigore",
       "rank": "Soldat",
       "power": 9305672,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 15)": 2,
@@ -2805,13 +2805,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "ARAGORN",
       "rank": "Veteran",
       "power": 260573371,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 3,
@@ -2847,13 +2847,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     },
     {
       "name": "Xetlac",
       "rank": "Offizier",
       "power": 1018469745,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Sandtruhe (Gruft Level 25)": 10,
@@ -2901,13 +2901,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Bär",
       "rank": "Veteran",
       "power": 388646351,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Gladiatorentruhe (Arena)": 1,
         "Sandtruhe (Gruft Level 20)": 1,
@@ -2950,13 +2950,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Akinohn",
       "rank": "Vorgesetzter",
       "power": 797882907,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Steintruhe (Gruft Level 25)": 2,
@@ -2999,13 +2999,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "K A Ğ A N",
       "rank": "Soldat",
       "power": 5125553,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Schneemann-Truhe (Schneemann)": 2,
         "Schöne Truhe (Gruft Level 15)": 3,
@@ -3030,13 +3030,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "TruerayTheOG",
       "rank": "Veteran",
       "power": 206419405,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 2,
         "Steintruhe (Gruft Level 25)": 1,
@@ -3066,13 +3066,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 50
+      "bankedTowerPoints": 100
     },
     {
       "name": "Crazy Wolf u Babsi",
       "rank": "Veteran",
       "power": 1168329095,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Eistruhe (Eis)": 1,
         "Gladiatorentruhe (Arena)": 1,
@@ -3131,13 +3131,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     },
     {
       "name": "Babsi",
       "rank": "Offizier",
       "power": 1279469215,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 3,
@@ -3192,13 +3192,13 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     },
     {
       "name": "kikito",
       "rank": "Vorgesetzter",
       "power": 387086411,
-      "tower": 1,
+      "tower": 0,
       "chests": {
         "Feuertruhe (Gruft Level 25)": 3,
         "Steintruhe (Gruft Level 25)": 2,
@@ -3230,7 +3230,7 @@
       "goalCyclesLeft": 0,
       "individualGoal": null,
       "penaltyPercent": null,
-      "bankedTowerPoints": 0
+      "bankedTowerPoints": 50
     }
   ],
   "evalStartDate": "2026-12-13",
@@ -3248,5 +3248,5 @@
     "text": "wünscht euch einen guten Rutsch und ein erfolgreiches neues Jahr!",
     "target": "2027-01-01T00:00"
   },
-  "lastUpdated": "2026-12-29T18:27:18.559Z"
+  "lastUpdated": "2026-12-29T20:43:56.419Z"
 }
