@@ -3292,6 +3292,20 @@
       "activeDays": 28,
       "customGoal": null,
       "joinDate": "2026-12-30"
+    },
+    {
+      "name": "Dariing",
+      "rank": "Veteran",
+      "chests": {},
+      "tower": 0,
+      "silver": 0,
+      "power": 16766526,
+      "startPower": 16766526,
+      "hero_level": 111,
+      "prevPower": 0,
+      "activeDays": 28,
+      "customGoal": null,
+      "joinDate": "2026-12-30"
     }
   ],
   "evalStartDate": "2026-12-13",
