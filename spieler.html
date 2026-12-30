@@ -897,12 +897,30 @@
                         <div class="text-right"><div class="text-[10px] uppercase text-slate-400 font-bold">Gesamtpunkte</div><div class="text-2xl font-cinzel font-bold text-amber-400">${s.totalPts.toLocaleString('de-DE')}</div></div>
                     </div>
                     ${s.isPaused ? `<div class="bg-sky-950/60 border border-sky-500/50 text-sky-200 rounded-xl px-3.5 py-2 text-xs font-semibold flex items-center gap-2"><i class="fa-solid fa-pause"></i> Dein Konto steht aktuell auf <strong>Pause (Urlaub)</strong> – du gerätst nicht ins Minus.</div>` : ''}
-                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
-                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3"><div class="text-[10px] uppercase text-slate-400 font-bold">Truhen</div><div class="text-sm font-bold text-amber-300 mt-0.5">${s.chestPts.toLocaleString('de-DE')} Pkt</div></div>
-                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3"><div class="text-[10px] uppercase text-slate-400 font-bold">Turmbau</div><div class="text-sm font-bold text-amber-200 mt-0.5">${s.towerPts.toLocaleString('de-DE')} Pkt</div></div>
-                        <div class="bg-slate-900/90 border ${s.bonusPts !== 0 ? (s.bonusPts > 0 ? 'border-emerald-500/50' : 'border-rose-500/50') : 'border-slate-700/80'} rounded-xl p-3" title="${escapeAttr(s.bonusReason || 'Extra-/Bonus-Punkte')}"><div class="text-[10px] uppercase ${s.bonusPts > 0 ? 'text-emerald-400' : (s.bonusPts < 0 ? 'text-rose-400' : 'text-slate-400')} font-bold">Bonus</div><div class="text-sm font-bold ${s.bonusPts > 0 ? 'text-emerald-300' : (s.bonusPts < 0 ? 'text-rose-300' : 'text-slate-300')} mt-0.5">${s.bonusPts > 0 ? '+' : ''}${s.bonusPts.toLocaleString('de-DE')} Pkt</div>${s.bonusReason ? `<div class="text-[9px] text-slate-400 truncate mt-0.5">${escapeAttr(s.bonusReason)}</div>` : ''}</div>
-                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3"><div class="text-[10px] uppercase text-cyan-400 font-bold">Silber</div><div class="text-sm font-bold text-cyan-300 mt-0.5">${formatSilver(s.silver)}</div></div>
-                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3"><div class="text-[10px] uppercase text-slate-400 font-bold">Macht</div><div class="text-sm font-bold text-slate-100 mt-0.5">${formatPower(s.currentPower)}</div></div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3">
+                            <div class="text-[10px] uppercase text-slate-400 font-bold">Truhen</div>
+                            <div class="text-sm font-bold text-amber-300 mt-0.5">${s.chestPts.toLocaleString('de-DE')} Pkt</div>
+                        </div>
+                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3">
+                            <div class="text-[10px] uppercase text-slate-400 font-bold">Turmbau</div>
+                            <div class="text-sm font-bold text-amber-200 mt-0.5">${s.towerPts.toLocaleString('de-DE')} Pkt</div>
+                        </div>
+                        <div class="col-span-2 sm:col-span-1 bg-slate-900/90 border ${s.bonusPts !== 0 ? (s.bonusPts > 0 ? 'border-emerald-500/50' : 'border-rose-500/50') : 'border-slate-700/80'} rounded-xl p-3" title="${escapeAttr(s.bonusReason || 'Extra-/Bonus-Punkte')}">
+                            <div class="text-[10px] uppercase ${s.bonusPts > 0 ? 'text-emerald-400' : (s.bonusPts < 0 ? 'text-rose-400' : 'text-slate-400')} font-bold">Bonus</div>
+                            <div class="text-sm font-bold ${s.bonusPts > 0 ? 'text-emerald-300' : (s.bonusPts < 0 ? 'text-rose-300' : 'text-slate-300')} mt-0.5">${s.bonusPts > 0 ? '+' : ''}${s.bonusPts.toLocaleString('de-DE')} Pkt</div>
+                            ${s.bonusReason ? `<div class="text-[9px] text-slate-400 truncate mt-0.5">${escapeAttr(s.bonusReason)}</div>` : ''}
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3">
+                            <div class="text-[10px] uppercase text-cyan-400 font-bold">Silber</div>
+                            <div class="text-sm font-bold text-cyan-300 mt-0.5">${formatSilver(s.silver)}</div>
+                        </div>
+                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-3">
+                            <div class="text-[10px] uppercase text-slate-400 font-bold">Macht</div>
+                            <div class="text-sm font-bold text-slate-100 mt-0.5 break-words tabular-nums">${formatPower(s.currentPower)}</div>
+                        </div>
                     </div>
                     <div class="space-y-1.5 max-h-60 overflow-y-auto custom-scrollbar">${chestsHtml}</div>
                 </div>`;
