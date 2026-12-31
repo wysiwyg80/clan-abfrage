@@ -3312,7 +3312,9 @@
     {
       "name": "Dariing",
       "rank": "Veteran",
-      "chests": {},
+      "chests": {
+        "Truhe der Festung der Verfluchten (Festung Level 20)": 1
+      },
       "tower": 0,
       "silver": 0,
       "power": 16766526,
