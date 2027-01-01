@@ -912,6 +912,10 @@
     "Truhe der Dunklen Omen (Event Dunkle Omen)": {
       "points": 0,
       "firstSeen": "2027-01-01"
+    },
+    "Arkantruhe (Event Dunkle Omen)": {
+      "points": 0,
+      "firstSeen": "2027-01-01"
     }
   },
   "clanData": [
@@ -3239,7 +3243,8 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 7,
         "Alte Truhe eines Kriegers (Epische Gruft Level 35)": 1,
         "Arachnia-Truhe (Epischer Trupp aus Arachnias Schwarm)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 4
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 4,
+        "Arkantruhe (Event Dunkle Omen)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-22",
