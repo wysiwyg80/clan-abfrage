@@ -908,6 +908,10 @@
     "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
       "points": 0,
       "firstSeen": "2026-11-09"
+    },
+    "Truhe der Dunklen Omen (Event Dunkle Omen)": {
+      "points": 0,
+      "firstSeen": "2027-01-01"
     }
   },
   "clanData": [
@@ -3414,7 +3418,8 @@
       "chests": {
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 2,
         "Truhe der Festung der Elfen (Festung Level 20)": 2,
-        "Truhe der Festung der Verfluchten (Festung Level 20)": 2
+        "Truhe der Festung der Verfluchten (Festung Level 20)": 2,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-30",
