@@ -924,6 +924,10 @@
     "Epische Omen-Truhe (Dunkle Omen beschwören)": {
       "points": 0,
       "firstSeen": "2027-01-02"
+    },
+    "Truhe Beute des Schreckens (Event Beute des Schreckens)": {
+      "points": 0,
+      "firstSeen": "2027-01-02"
     }
   },
   "clanData": [
@@ -2355,7 +2359,8 @@
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 3,
         "Truhe der Festung der Elfen (Festung Level 15)": 9,
         "Truhe der Festung der Elfen (Festung Level 20)": 8,
-        "Truhe der Festung der Verfluchten (Festung Level 20)": 5
+        "Truhe der Festung der Verfluchten (Festung Level 20)": 5,
+        "Truhe Beute des Schreckens (Event Beute des Schreckens)": 1
       },
       "growth": 0,
       "silver": 0,
