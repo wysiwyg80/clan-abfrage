@@ -481,6 +481,10 @@
       "points": 0,
       "firstSeen": "2026-11-22"
     },
+    "Kleine Omen-Truhe (Dunkle Omen beschwören)": {
+      "points": 0,
+      "firstSeen": "2027-01-02"
+    },
     "Barbarentruhe (Heldenhafte Monster Level 19)": {
       "points": 0,
       "firstSeen": "2026-11-09"
@@ -508,6 +512,10 @@
     "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": {
       "points": 25,
       "firstSeen": "2026-11-10"
+    },
+    "Epische Omen-Truhe (Dunkle Omen beschwören)": {
+      "points": 0,
+      "firstSeen": "2027-01-02"
     },
     "Olympus-Truhe (Event Prüfungen von Olympus)": {
       "points": 0,
@@ -881,6 +889,10 @@
       "points": 50,
       "firstSeen": "2026-11-09"
     },
+    "Truhe Beute des Schreckens (Event Beute des Schreckens)": {
+      "points": 0,
+      "firstSeen": "2027-01-02"
+    },
     "Truhe der epischen Monster (Epischer Trupp der Untoten)": {
       "points": 125,
       "firstSeen": "2026-11-09"
@@ -916,18 +928,6 @@
     "Heldenhafte Monster Level 25 (Heldenhafte Monster Level 25)": {
       "points": 0,
       "firstSeen": "2026-11-09"
-    },
-    "Kleine Omen-Truhe (Dunkle Omen beschwören)": {
-      "points": 0,
-      "firstSeen": "2027-01-02"
-    },
-    "Epische Omen-Truhe (Dunkle Omen beschwören)": {
-      "points": 0,
-      "firstSeen": "2027-01-02"
-    },
-    "Truhe Beute des Schreckens (Event Beute des Schreckens)": {
-      "points": 0,
-      "firstSeen": "2027-01-02"
     }
   },
   "clanData": [
@@ -951,6 +951,7 @@
         "Vergessene Truhe (Gruft Level 25)": 4,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Olympus-Truhe (Event Prüfungen von Olympus)": 250,
         "Epische Truhe des Wohlstands (Clan-Wohlstand)": 3,
@@ -960,8 +961,7 @@
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 9,
         "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 9,
         "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 3,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 388,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 388
       },
       "silver": 0,
       "joinDate": "2026-12-12",
@@ -987,6 +987,7 @@
         "Steintruhe (Gruft Level 25)": 16,
         "Knochentruhe (Gruft Level 25)": 18,
         "Schneemann-Truhe (Schneemann)": 1,
+        "Arkantruhe (Event Dunkle Omen)": 2,
         "Barbarentruhe (Gruft Level 25)": 16,
         "Schöne Truhe (Gruft Level 25)": 14,
         "Truhe der Maya (Gruft Level 25)": 18,
@@ -1011,6 +1012,7 @@
         "Aufgegebene Truhe (Epische Gruft Level 30)": 2,
         "Geflochtene Truhe (Epische Gruft Level 30)": 5,
         "Geflochtene Truhe (Epische Gruft Level 35)": 2,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 19,
         "Truhe des Priesters (Epische Gruft Level 30)": 1,
@@ -1035,9 +1037,7 @@
         "Alte Truhe eines Kriegers (Epische Gruft Level 30)": 1,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 4,
         "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 4,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 1,
-        "Arkantruhe (Event Dunkle Omen)": 2,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 30)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1208,14 +1208,14 @@
         "Skarabäus-Truhe (Epische Gruft Level 25)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 25)": 1,
         "Weiße Holztruhe (Epische Gruft Level 30)": 1,
+        "Weiße Holztruhe (Epische Gruft Level 35)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 9,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 8,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 2,
         "Truhe der Festung der Elfen (Festung Level 20)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 1,
-        "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 1,
-        "Weiße Holztruhe (Epische Gruft Level 35)": 1
+        "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1492,19 +1492,19 @@
         "Steintruhe (Gruft Level 25)": 27,
         "Knochentruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 1,
+        "Arkantruhe (Event Dunkle Omen)": 1,
         "Barbarentruhe (Gruft Level 25)": 3,
         "Infernale Truhe (Gruft Level 25)": 52,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 16,
         "Fenrirs Truhe (Epischer Fenrir-Trupp)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 30)": 8,
         "Jörmungandrs Truhe (Epischer Jörmungandr-Trupp)": 2,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 2,
-        "Truhe der Autorität (Turnier Triumph der Autorität)": 1,
-        "Arkantruhe (Event Dunkle Omen)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der Autorität (Turnier Triumph der Autorität)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1590,9 +1590,9 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Harpyien-Truhe (Epische Gruft Level 30)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1641,6 +1641,7 @@
       "power": 313607141,
       "tower": 0,
       "chests": {
+        "Sandtruhe (Gruft Level 20)": 1,
         "Sandtruhe (Gruft Level 25)": 3,
         "Feuertruhe (Gruft Level 25)": 4,
         "Steintruhe (Gruft Level 25)": 2,
@@ -1649,12 +1650,14 @@
         "Schöne Truhe (Gruft Level 20)": 3,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 25)": 5,
+        "Truhe der Orks (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 25)": 2,
         "Infernale Truhe (Gruft Level 25)": 1,
         "Truhe der Kobra (Gruft Level 25)": 5,
         "Vergessene Truhe (Gruft Level 25)": 7,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
@@ -1665,10 +1668,7 @@
         "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": 3,
         "Truhe der Festung der Verfluchten (Festung Level 25)": 21,
         "Truhe der Verfluchten (Heldenhafte Monster Level 18)": 1,
-        "Truhe der Verfluchten (Heldenhafte Monster Level 23)": 1,
-        "Sandtruhe (Gruft Level 20)": 1,
-        "Truhe der Orks (Gruft Level 20)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der Verfluchten (Heldenhafte Monster Level 23)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1699,13 +1699,13 @@
         "Truhe des Händlers (Söldner-Börse)": 2,
         "Holztruhe (Turnier Kampf um den Thron)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 25-29)": 1,
         "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 2,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 95,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 95
       },
       "growth": 0,
       "silver": 0,
@@ -1783,6 +1783,7 @@
         "Weiße Holztruhe (Epische Gruft Level 25)": 1,
         "Aufgegebene Truhe (Epische Gruft Level 25)": 1,
         "Geflochtene Truhe (Epische Gruft Level 25)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 5,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 9,
@@ -1793,8 +1794,7 @@
         "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": 2,
         "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 5,
         "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 25)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1862,8 +1862,8 @@
         "Barbarentruhe (Epische Gruft Level 35)": 2,
         "Harpyien-Truhe (Epische Gruft Level 20)": 1,
         "Harpyien-Truhe (Epische Gruft Level 30)": 2,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -1892,15 +1892,15 @@
         "Knochentruhe (Gruft Level 20)": 2,
         "Knochentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 20)": 4,
+        "Schöne Truhe (Gruft Level 25)": 3,
         "Truhe der Orks (Gruft Level 20)": 2,
         "Infernale Truhe (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 20)": 8,
         "Infernale Truhe (Gruft Level 25)": 1,
+        "Vergessene Truhe (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 12,
         "Holztruhe (Turnier Kampf um den Thron)": 1,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
-        "Schöne Truhe (Gruft Level 25)": 3,
-        "Vergessene Truhe (Gruft Level 25)": 1
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -1965,11 +1965,11 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Harpyien-Truhe (Epische Gruft Level 30)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 4,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 4,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 4
       },
       "silver": 0,
       "joinDate": "2026-12-13",
@@ -2002,6 +2002,7 @@
         "Schöne Truhe (Gruft Level 20)": 3,
         "Truhe der Maya (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 15)": 2,
+        "Truhe der Orks (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 15)": 3,
         "Truhe der Kobra (Gruft Level 15)": 2,
         "Truhe der Kobra (Gruft Level 20)": 5,
@@ -2010,8 +2011,7 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 20)": 3,
-        "Truhe der Orks (Gruft Level 25)": 1
+        "Seltene Drachentruhe (Seltene Gruft Level 20)": 3
       },
       "growth": 0,
       "silver": 0,
@@ -2077,13 +2077,13 @@
         "Vergessene Truhe (Gruft Level 25)": 5,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
+        "Epische Omen-Truhe (Dunkle Omen beschwören)": 4,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 2,
         "Truhe der Festung der Elfen (Festung Level 25)": 1,
         "Truhe der Verfluchten (Heldenhafte Monster Level 18)": 1,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 333,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
-        "Epische Omen-Truhe (Dunkle Omen beschwören)": 4
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 333
       },
       "growth": 0,
       "silver": 0,
@@ -2239,7 +2239,9 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 16,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Trillium-Truhe (Epische Gruft Level 25)": 4,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
+        "Epische Omen-Truhe (Dunkle Omen beschwören)": 4,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 4,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 5,
@@ -2256,9 +2258,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 20-24)": 1,
         "Alte Truhe eines Kriegers (Epische Gruft Level 25)": 3,
         "Gewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 9,
-        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 10,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
-        "Epische Omen-Truhe (Dunkle Omen beschwören)": 4
+        "Ungewöhnliche Truhe des Wohlstands (Clan-Wohlstand)": 10
       },
       "growth": 0,
       "silver": 0,
@@ -2302,24 +2302,6 @@
       "individualGoal": null,
       "penaltyPercent": null,
       "bankedTowerPoints": 100
-    },
-    {
-      "name": "Lily",
-      "rank": "Soldat",
-      "power": 88936276,
-      "tower": 0,
-      "chests": {},
-      "growth": 0,
-      "silver": 0,
-      "joinDate": "2026-12-13",
-      "customGoal": null,
-      "hero_level": 149,
-      "startPower": 88936276,
-      "bonusPoints": 500,
-      "goalCyclesLeft": 0,
-      "individualGoal": null,
-      "penaltyPercent": null,
-      "bankedTowerPoints": 0
     },
     {
       "name": "Xaxa",
@@ -2451,6 +2433,7 @@
         "Schneemann-Truhe (Schneemann)": 2,
         "Barbarentruhe (Gruft Level 15)": 2,
         "Schöne Truhe (Gruft Level 15)": 1,
+        "Schöne Truhe (Gruft Level 20)": 1,
         "Schöne Truhe (Gruft Level 25)": 1,
         "Truhe der Maya (Gruft Level 15)": 1,
         "Truhe der Maya (Gruft Level 20)": 1,
@@ -2462,13 +2445,12 @@
         "Vergessene Truhe (Gruft Level 25)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
         "Truhe der Festung der Elfen (Festung Level 15)": 3,
         "Truhe der Festung der Elfen (Festung Level 20)": 2,
-        "Truhe der Festung der Verfluchten (Festung Level 20)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
-        "Schöne Truhe (Gruft Level 20)": 1
+        "Truhe der Festung der Verfluchten (Festung Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2503,11 +2485,11 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Truhe des Händlers (Söldner-Börse)": 2,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 3,
         "Truhe der Festung der Elfen (Festung Level 15)": 13,
-        "Truhe der Festung der Elfen (Festung Level 20)": 12,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der Festung der Elfen (Festung Level 20)": 12
       },
       "growth": 0,
       "silver": 0,
@@ -2540,6 +2522,7 @@
         "Schneemann-Truhe (Schneemann)": 4,
         "Barbarentruhe (Gruft Level 15)": 1,
         "Barbarentruhe (Gruft Level 20)": 1,
+        "Barbarentruhe (Gruft Level 25)": 1,
         "Schöne Truhe (Gruft Level 20)": 2,
         "Truhe der Maya (Gruft Level 15)": 2,
         "Truhe der Maya (Gruft Level 20)": 1,
@@ -2553,15 +2536,14 @@
         "Barbarentruhe (Epische Gruft Level 15)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 20)": 1,
         "Aufgegebene Truhe (Epische Gruft Level 20)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
+        "Kleine Omen-Truhe (Dunkle Omen beschwören)": 16,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 1,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 2,
         "Seltene Drachentruhe (Seltene Gruft Level 20)": 1,
         "Truhe der Verfluchten (Epische Gruft Level 25)": 1,
-        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
-        "Kleine Omen-Truhe (Dunkle Omen beschwören)": 16,
-        "Barbarentruhe (Gruft Level 25)": 1
+        "Runentruhe (Lvl. 25-29 Überfallender Runen-Trupp)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2716,6 +2698,7 @@
         "Schöne Truhe (Gruft Level 15)": 7,
         "Truhe der Maya (Gruft Level 15)": 3,
         "Truhe der Orks (Gruft Level 15)": 4,
+        "Infernale Truhe (Gruft Level 15)": 1,
         "Truhe der Kobra (Gruft Level 15)": 2,
         "Truhe der Kobra (Gruft Level 20)": 1,
         "Vergessene Truhe (Gruft Level 15)": 5,
@@ -2725,12 +2708,11 @@
         "Titanstahl-Truhe (Epische Gruft Level 15)": 1,
         "Weiße Holztruhe (Epische Gruft Level 15)": 3,
         "Weiße Holztruhe (Epische Gruft Level 20)": 2,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 4,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 1,
-        "Truhe des Priesters (Epische Gruft Level 15)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
-        "Infernale Truhe (Gruft Level 15)": 1
+        "Truhe des Priesters (Epische Gruft Level 15)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2801,6 +2783,8 @@
       "power": 143571161,
       "tower": 0,
       "chests": {
+        "Holztruhe (Bank)": 3,
+        "Bronzetruhe (Bank)": 3,
         "Goldene Truhe (Bank)": 6,
         "Sandtruhe (Gruft Level 20)": 5,
         "Feuertruhe (Gruft Level 20)": 6,
@@ -2827,6 +2811,7 @@
         "Titanstahl-Truhe (Epische Gruft Level 20)": 5,
         "Aufgegebene Truhe (Epische Gruft Level 20)": 4,
         "Geflochtene Truhe (Epische Gruft Level 20)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
         "Schildkröten-Truhe (Epische Gruft Level 20)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 6,
         "Truhe des Priesters (Epische Gruft Level 15)": 1,
@@ -2839,10 +2824,7 @@
         "Alte Truhe eines Kriegers (Epische Gruft Level 20)": 1,
         "Truhe der Festung der Verfluchten (Festung Level 20)": 1,
         "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 11,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
-        "Holztruhe (Bank)": 3,
-        "Bronzetruhe (Bank)": 3
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -2904,6 +2886,7 @@
         "Schöne Truhe (Gruft Level 15)": 3,
         "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Maya (Gruft Level 20)": 1,
+        "Truhe der Orks (Gruft Level 15)": 1,
         "Truhe der Orks (Gruft Level 20)": 3,
         "Infernale Truhe (Gruft Level 15)": 1,
         "Infernale Truhe (Gruft Level 20)": 4,
@@ -2912,8 +2895,7 @@
         "Ahnentruhe (Event Aufstieg der Ahnen)": 24,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
-        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2,
-        "Truhe der Orks (Gruft Level 15)": 1
+        "Truhe der Zwergen-Werkstatt (Gruft Level 20)": 2
       },
       "growth": 0,
       "silver": 0,
@@ -2940,8 +2922,8 @@
         "Truhe der Maya (Gruft Level 15)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 16,
-        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
+        "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2
       },
       "growth": 0,
       "silver": 0,
@@ -2975,11 +2957,11 @@
         "Vergessene Truhe (Gruft Level 15)": 5,
         "Ahnentruhe (Event Aufstieg der Ahnen)": 26,
         "Barbarentruhe (Epische Gruft Level 15)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 4,
         "Seltene Drachentruhe (Seltene Gruft Level 15)": 1,
-        "Truhe der Festung der Elfen (Festung Level 15)": 4,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5
+        "Truhe der Festung der Elfen (Festung Level 15)": 4
       },
       "growth": 0,
       "silver": 0,
@@ -3018,12 +3000,12 @@
         "Barbarentruhe (Epische Gruft Level 25)": 1,
         "Jörmungandrs Truhe (Jörmungandr-Shop)": 5,
         "Aufgegebene Truhe (Epische Gruft Level 30)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 15)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3,
         "Seltene Drachentruhe (Seltene Gruft Level 25)": 5,
         "Truhe der Festung der Elfen (Festung Level 15)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 20)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -3045,10 +3027,13 @@
       "tower": 0,
       "chests": {
         "Eistruhe (Eis)": 1,
+        "Holztruhe (Bank)": 3,
+        "Bronzetruhe (Bank)": 3,
         "Sandtruhe (Gruft Level 25)": 12,
         "Feuertruhe (Gruft Level 25)": 13,
         "Steintruhe (Gruft Level 25)": 11,
         "Knochentruhe (Gruft Level 25)": 10,
+        "Arkantruhe (Event Dunkle Omen)": 7,
         "Barbarentruhe (Gruft Level 25)": 9,
         "Schöne Truhe (Gruft Level 25)": 10,
         "Truhe der Maya (Gruft Level 25)": 15,
@@ -3068,6 +3053,7 @@
         "Weiße Holztruhe (Epische Gruft Level 35)": 2,
         "Aufgegebene Truhe (Epische Gruft Level 35)": 1,
         "Geflochtene Truhe (Epische Gruft Level 35)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
         "Barbarentruhe (Heldenhafte Monster Level 24)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 2,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 6,
@@ -3082,11 +3068,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 9,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 3,
         "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 3,
-        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 1071,
-        "Arkantruhe (Event Dunkle Omen)": 7,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
-        "Holztruhe (Bank)": 3,
-        "Bronzetruhe (Bank)": 3
+        "Epische Truhe des Goldenen Wächters (Epischer Ahnentrupp)": 1071
       },
       "growth": 0,
       "silver": 0,
@@ -3165,6 +3147,7 @@
         "Sandtruhe (Gruft Level 25)": 3,
         "Steintruhe (Gruft Level 25)": 4,
         "Knochentruhe (Gruft Level 25)": 3,
+        "Arkantruhe (Event Dunkle Omen)": 4,
         "Truhe der Maya (Gruft Level 25)": 1,
         "Truhe der Orks (Gruft Level 25)": 1,
         "Infernale Truhe (Gruft Level 25)": 1,
@@ -3176,6 +3159,7 @@
         "Trillium-Truhe (Epische Gruft Level 35)": 12,
         "Briareus-Truhe (Epischer-Briareus-Trupp)": 1,
         "Weiße Holztruhe (Epische Gruft Level 30)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Infernotruhe (Heldenhafte Monster Level 40)": 1,
         "Barbarentruhe (Heldenhafte Monster Level 34)": 1,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
@@ -3198,9 +3182,7 @@
         "Runentruhe (Lvl. 40-44 Überfallender Runen-Trupp)": 8,
         "Truhe der Verfluchten (Heldenhafte Monster Level 38)": 1,
         "Arachnia-Truhe (Epischer Trupp aus Arachnias Schwarm)": 2,
-        "Truhe der epischen Monster (Epischer Trupp der Untoten)": 4,
-        "Arkantruhe (Event Dunkle Omen)": 4,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe der epischen Monster (Epischer Trupp der Untoten)": 4
       },
       "growth": 0,
       "silver": 0,
@@ -3286,6 +3268,7 @@
         "Weiße Holztruhe (Epische Gruft Level 35)": 2,
         "Aufgegebene Truhe (Epische Gruft Level 35)": 3,
         "Geflochtene Truhe (Epische Gruft Level 35)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 7,
         "Truhe des Priesters (Epische Gruft Level 35)": 1,
@@ -3303,8 +3286,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 40-44)": 7,
         "Alte Truhe eines Kriegers (Epische Gruft Level 35)": 1,
         "Arachnia-Truhe (Epischer Trupp aus Arachnias Schwarm)": 1,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 4,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 4
       },
       "silver": 0,
       "joinDate": "2026-12-22",
@@ -3330,6 +3312,7 @@
         "Steintruhe (Gruft Level 25)": 2,
         "Knochentruhe (Gruft Level 25)": 1,
         "Schneemann-Truhe (Schneemann)": 1,
+        "Arkantruhe (Event Dunkle Omen)": 1,
         "Barbarentruhe (Gruft Level 25)": 3,
         "Schöne Truhe (Gruft Level 25)": 5,
         "Truhe der Maya (Gruft Level 25)": 3,
@@ -3350,6 +3333,7 @@
         "Weiße Holztruhe (Epische Gruft Level 35)": 3,
         "Aufgegebene Truhe (Epische Gruft Level 35)": 2,
         "Geflochtene Truhe (Epische Gruft Level 35)": 2,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Schildkröten-Truhe (Epische Gruft Level 35)": 3,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 3,
@@ -3366,9 +3350,7 @@
         "Saphir-Truhe (Schatzkammer der Ahnen Level 30-34)": 1,
         "Alte Truhe eines Kriegers (Epische Gruft Level 35)": 3,
         "Unionstruhe (Persönliche Belohnung Union des Triumphs)": 8,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 1,
-        "Arkantruhe (Event Dunkle Omen)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 2
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-22",
@@ -3389,6 +3371,7 @@
       "power": 387086411,
       "tower": 0,
       "chests": {
+        "Holztruhe (Bank)": 3,
         "Sandtruhe (Gruft Level 25)": 8,
         "Feuertruhe (Gruft Level 25)": 9,
         "Steintruhe (Gruft Level 25)": 10,
@@ -3408,6 +3391,7 @@
         "Skorpion-Truhe (Epische Gruft Level 35)": 1,
         "Minotaurus-Truhe (Epische Gruft Level 35)": 1,
         "Titanstahl-Truhe (Epische Gruft Level 35)": 1,
+        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
         "Blitzmarsch-Truhe (Event Aufstieg der Ahnen)": 1,
         "Truhe der Zwergen-Werkstatt (Gruft Level 25)": 11,
         "Truhe des Priesters (Epische Gruft Level 35)": 1,
@@ -3416,9 +3400,7 @@
         "Truhe der alten Bastion (Epische Gruft Level 15)": 1,
         "Saphir-Truhe (Schatzkammer der Ahnen Level 35-39)": 3,
         "Runentruhe (Lvl. 35-39 Überfallender Runen-Trupp)": 3,
-        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 1,
-        "Truhe der Dunklen Omen (Event Dunkle Omen)": 5,
-        "Holztruhe (Bank)": 3
+        "Truhe des Hauses des Schreckens (Epische Gruft Level 35)": 1
       },
       "growth": 0,
       "silver": 0,
@@ -3441,7 +3423,9 @@
       "chests": {
         "Sandtruhe (Gruft Level 15)": 2,
         "Sandtruhe (Gruft Level 25)": 1,
+        "Feuertruhe (Gruft Level 25)": 2,
         "Steintruhe (Gruft Level 20)": 1,
+        "Arkantruhe (Event Dunkle Omen)": 1,
         "Schöne Truhe (Gruft Level 20)": 1,
         "Truhe der Orks (Gruft Level 20)": 1,
         "Infernale Truhe (Gruft Level 15)": 1,
@@ -3449,12 +3433,10 @@
         "Vergessene Truhe (Gruft Level 15)": 2,
         "Vergessene Truhe (Gruft Level 20)": 1,
         "Weiße Holztruhe (Epische Gruft Level 25)": 1,
-        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
-        "Truhe der Festung der Elfen (Festung Level 30)": 1,
         "Truhe der Dunklen Omen (Event Dunkle Omen)": 2,
         "Kleine Omen-Truhe (Dunkle Omen beschwören)": 24,
-        "Arkantruhe (Event Dunkle Omen)": 1,
-        "Feuertruhe (Gruft Level 25)": 2
+        "Seltene Drachentruhe (Seltene Gruft Level 30)": 1,
+        "Truhe der Festung der Elfen (Festung Level 30)": 1
       },
       "silver": 0,
       "joinDate": "2026-12-29",
@@ -3523,5 +3505,5 @@
     "text": "Wir brauchen Mitglieder!",
     "target": ""
   },
-  "lastUpdated": "2027-01-01T18:59:55.740Z"
+  "lastUpdated": "2027-01-02T10:36:18.482Z"
 }
